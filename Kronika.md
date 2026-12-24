@@ -1,0 +1,593 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1772 · Pustynia nad jeziorem
+
+Bielsko leży wśród lasów, kilka kilometrów na południowy wschód od [Koczały](https://adamzorib.github.io/koczala/). To właściwie dwie osady. Jest wieś i jest osada przy tartaku, prawie dwa kilometry dalej na północ. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631) [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) Do 1945 roku wieś nazywała się Bölzig. [45](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
+
+Wiele wsi w okolicy ma dokumenty z czasów krzyżackich. Bielsko nie. Nie znaleźliśmy żadnego śladu wsi sprzed XVII wieku.
+
+### Młynarz bez młyna
+
+Młyn w pobliskim Hamrze spłonął, najpewniej w czasie wojny ze Szwedami. W 1662 roku młynarz Jakub Fenc poprosił o pomoc starościnę człuchowską. Młyn był zrujnowany „przez teraźniejsze nieszczęśliwe czasy”, a resztę zabrał ogień. Starościna Joanna Katarzyna Leszczyńska dała mu wtedy „sztukę pustyni nad jeziorem Belskim”, między Hamrem a Koczałą. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Pustynią nazywano ziemię, której nikt nie uprawiał. To najstarszy znany ślad tej nazwy. O wsi dokument jeszcze nie mówi, tylko o jeziorze.
+
+### Ośmiu ludzi
+
+W 1748 roku urzędnik spisywał majątek starostwa. Zapisał „Folwark Bielski, nad jeziorem Bielskiem, z pustkowiem Bryl” i wymienił, kto tu mieszka. Jergie Zych, Martyn Lic, Jakub Szram, Jakub Lider, Krystyan Hync, Jergie Lic, Michel Dreysz i Ertman Dera. [7](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) To pierwsi mieszkańcy, których znamy z nazwiska. Żon i dzieci spis nie podaje.
+
+![„Mieszkają tu”](assets/folwark1748.webp)
+
+Wpis o „Folwarku Bielskim, nad jeziorem Bielskiem” w inwentarzu starostwa człuchowskiego. Przedruk Pawła Panskego. [7](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+Co roku przynosili starostwu 251 florenów i 12 groszy. [7](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) W tutejszym borze trzymano też pszczoły, w dziuplach drzew. [7](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) W 1772 roku, kiedy przyszli Prusacy, mieszkali tu sami chłopi na czynszu. Sołtysa nie mieli. [8](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=91)
+
+## 1772–1871 · Nowa osada królewska
+
+### Trzynaście dymów
+
+Pruska książka z 1789 roku nazywa „Bölsk” nową osadą królewską. Miał trzynaście [dymów](https://adamzorib.github.io/czarne/slownik.html#dym), a pobliski Brill dwa. [9](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=161) Potem wieś rosła szybko. W 1845 roku miała 292 mieszkańców, w 1867 już 528. [11](https://www.digitale-sammlungen.de/de/view/bsb11121972?page=632) [15](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496)
+
+![„Boelsk”](assets/mapa1800.webp)
+
+Mapa z pomiarów z lat 1796–1802. Obok wsi widać „Brill”, a między wsią i Hamrem jezioro bez nazwy. [4](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/)
+
+### Sąd przyjeżdża do wsi
+
+Po sprawiedliwość trzeba było jechać do Białego Boru. [10](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17) W 1858 roku sędzia zaczął w wyznaczone dni przyjeżdżać do Bölzig. Urzędowe sprawozdanie podaje powód: miało być łatwiej załatwiać sprawy, „w interesie publiczności”. [12](https://www.digitale-sammlungen.de/de/view/bsb10509828?page=488) Na 1897 rok zaplanowano siedem takich dni. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_272_257835)
+
+Kościoła wieś nie miała. Według książki z 1868 roku katolicy należeli do parafii w Koczale, a ewangelicy do [Pakotulska](https://adamzorib.github.io/pakotulsko/). Szkoła była na miejscu. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
+
+## 1871–1918 · Mróz, bliźnięta i pociąg
+
+### Dwóch Johannów Dietzów
+
+W 1873 roku wybierano posłów do pruskiego sejmu. Najpierw zwykli wyborcy, podzieleni według podatków na trzy grupy, wybierali elektorów. W Bölzig w drugiej grupie wygrał Johann Dietz. Kłopot w tym, że na liście było dwóch ludzi o tym nazwisku. Jeden był gospodarzem na połowie gospodarstwa, drugi miał tylko chatę. W protokole zapisano, że wygrał gospodarz, i nikt się nie sprzeciwił. [16](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286)
+
+Potem przewodniczący Trabandt sam doniósł o błędzie. Za nieobecnego wyborcę zagłosował ktoś, kto nie miał prawa. Dietz dostał szesnaście głosów z trzydziestu jeden, czyli ledwie ponad połowę. Bez tego jednego głosu nie miałby większości. „Nie został więc wybrany zgodnie z prawem”, usłyszeli posłowie w Berlinie. [16](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286)
+
+![„Dwaj prawyborcy o nazwisku Johann Dietz”](assets/wybory1873.webp)
+
+Fragment przemówienia o wyborach w Bölzig ze stenogramu pruskiego sejmu. [16](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286)
+
+### Dzieci, które nie zamarzły
+
+W marcu 1886 roku gazety od Prus po Bawarię podały straszną wiadomość. W Bölzig pięcioro dzieci zamarzło w drodze do szkoły. Pierwsza miała to napisać gazeta z Grudziądza. [19](https://www.digitale-sammlungen.de/de/view/bsb11483475?page=89) Pismo dla nauczycieli dopisało od siebie łzy, zimno i szczękanie zębami. [20](https://www.digitale-sammlungen.de/de/view/bsb11519451?page=117)
+
+Wyśmiał to berliński tygodnik satyryczny „Kladderadatsch”. „Korespondent gazety z niedbalstwa zamroził w okolicy Bölzig pięcioro małych uczniów”, napisał. Sprawę zbadano i na szczęście żadne z dzieci nie zamarzło. Są tak samo „unverfroren” jak reporter, dodał. To gra słów. „Unverfroren” znaczy po niemiecku „bezczelny”, ale brzmi też jak „niezamarznięty”. [21](https://www.digitale-sammlungen.de/de/view/bsb11464400?page=62) Innego sprostowania nie znaleźliśmy.
+
+![Reporter i pięcioro dzieci](assets/sprostowanie1886.webp)
+
+Żart berlińskiego tygodnika „Kladderadatsch” z fałszywej wiadomości. [21](https://www.digitale-sammlungen.de/de/view/bsb11464400?page=62)
+
+### Koniec wypasu
+
+Gospodarze z Bölzig mieli stare prawo do wypasu zwierząt w państwowym lesie. Państwo to prawo wykupywało. W 1886 roku małżeństwo Trappów miało dostać za nie 553 marki, a spadkobiercy Carla Wilhelma Brüske prawie 358. [22](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=499)
+
+### Czterdzieści cztery lata różnicy
+
+Około 1887 roku szkoła w Bölzig miała 165 uczniów. Uczyło ich dwóch ludzi. Karl Orthmann, ewangelik, urodził się w 1822 roku i skończył szkołę dla nauczycieli w 1841. Paul Rendschmidt, katolik, urodził się w 1866 roku i skończył taką szkołę w 1886. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Orthmann uczył we wsi co najmniej od 1867 roku. W 1889 roku był już na emeryturze. [13](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=448) [23](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=218)
+
+### Posada, której nie było
+
+We wrześniu 1889 roku oszust Johannes Müller pokazał teściowi, leśniczemu z [Polnicy](https://adamzorib.github.io/polnica/), pismo urzędu. Miał od 15 września objąć jedyną posadę dla nauczyciela katolika w Bölzig. Pismo sfałszował. Posady nie było. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836) Całą historię opowiada kronika Polnicy.
+
+Prawdziwi nauczyciele uczyli w jednej szkole dzieci obu wyznań. [59](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=26) W 1890 roku we wsi mieszkało 576 osób: 302 ewangelików, 256 katolików i osiemnastu Żydów. [27](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
+### Wrony numer 697 i 698
+
+Pod koniec XIX wieku uczeni w Berlinie sprawdzali, co jedzą wrony. W trzy lata zajrzeli do żołądków ponad trzech tysięcy ptaków. Dwa z nich, o numerach 697 i 698, przysłano z wybudowań Bölzig, czyli z zagród poza wsią. [29](https://www.digitale-sammlungen.de/de/view/bsb12058985?page=326)
+
+### Dwa razy bliźnięta
+
+Wiosną 1900 roku do Bölzig przyjechali z kontrolą radca szkolny i inspektor. Było przed południem, a szkoła była zamknięta. Zapukali. Otworzył pierwszy nauczyciel i przeprosił. W nocy urodziły mu się bliźnięta, więc odwołał lekcje. Panowie zajrzeli do kołyski i pogratulowali. [30](https://www.digitale-sammlungen.de/de/view/bsb12042220?page=217)
+
+Poszli do drugiego nauczyciela. Jego klasa też była pusta. On również mówił, że w nocy powiększyła mu się rodzina. „Chyba nie też bliźnięta?”, zażartował radca. „Owszem, panie radco, też bliźnięta”. [30](https://www.digitale-sammlungen.de/de/view/bsb12042220?page=217)
+
+![„Chyba nie też bliźnięta?”](assets/blizneta1900.webp)
+
+Druga część wiadomości w gazecie z Bawarii. [30](https://www.digitale-sammlungen.de/de/view/bsb12042220?page=217)
+
+Historię wydrukowały gazety od Torunia po Bawarię. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_110_163375) [30](https://www.digitale-sammlungen.de/de/view/bsb12042220?page=217) Nazwisk nauczycieli żadna nie podała. Czy to prawda, można by sprawdzić w księgach urodzeń z Koczały.
+
+### Stacja w lesie
+
+W sierpniu 1901 roku kolej szukała firm, które postawią budynki na przystankach w Nowej Brdzie, Bölzig i Koczale. [33](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1523) Rok później dworzec był gotowy. Potem przyszły szosa, poczta i w 1912 roku pierwszy telefon. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) Stacja stanęła z dala od wsi, pod lasem. Przy niej wyrosły tartaki. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3476)
+
+![Budynki na trzech przystankach](assets/przetarg1901.webp)
+
+Kolej szuka firm, które postawią budynki w Nowej Brdzie, Bielsku i Koczale. [33](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1523)
+
+### Lato 1911 roku
+
+W lipcu 1911 roku niemiecka gazeta w Pensylwanii podała wiadomość ze starego kraju. Na wybudowaniach Bölzig spłonęła w pożarze czternastoletnia siostra gospodarza Beckera. [36](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1911-07-13_1) We wrześniu ta sama gazeta napisała, że na dworcu w Miastku pociąg przejechał tartacznika Beckera z Bölzig. [37](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1911-09-14_1) Czy ci dwaj Beckerowie byli rodziną, nie wiemy.
+
+Spis z grudnia 1910 roku naliczył w Bölzig 760 osób. Tylu mieszkańców wieś nigdy wcześniej nie miała. [35](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+## 1918–1945 · Kwadrans
+
+### Wpół do dziesiątej rano
+
+We wtorek 23 września 1924 roku większość ludzi była w polu. O wpół do dziesiątej rano zapaliła się jedna ze stodół, najpewniej przez czyjąś nieostrożność. Wiał silny wiatr, a dachy były ze słomy. W jakiś kwadrans ogień objął prawie całą wieś. [38](https://www.digitale-sammlungen.de/de/view/bsb00001162?page=982)
+
+![„Katastrofalny pożar w Bölzig”](assets/pozar1924.webp)
+
+Gazeta z Coburga, 26 września 1924 roku. Skrót „½10 Uhr” znaczy wpół do dziesiątej. [38](https://www.digitale-sammlungen.de/de/view/bsb00001162?page=982)
+
+Z sześćdziesięciu zagród trzydzieści jeden spaliło się do fundamentów. Z dobytku prawie nic nie uratowano. Zginęło dużo bydła i drobiu. Czterdzieści cztery rodziny, 171 osób, zostały bez dachu nad głową. [38](https://www.digitale-sammlungen.de/de/view/bsb00001162?page=982) O ofiarach wśród ludzi gazety nie pisały.
+
+Pierwsze doniesienia mówiły o około czterdziestu zagrodach, trzech czwartych wsi i całych zbiorach spalonych w stodołach. [39](https://www.digitale-sammlungen.de/de/view/bsb00133585?page=591) [40](https://www.digitale-sammlungen.de/de/view/bsb00085861?page=599) Późniejsze opracowanie podaje dwadzieścia siedem. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) Trzymamy się wiadomości z 26 września, bo jest najdokładniejsza.
+
+### Dwie szkoły
+
+Trzy lata po pożarze szkoła w Bölzig miała trzy klasy i trzech nauczycieli. Chodziło do niej 110 dzieci, równo 55 chłopców i 55 dziewcząt. Druga szkoła, w Hamrze, miała 41 dzieci. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+### Dom z podcieniem
+
+W 1938 roku wydano książkę o dawnych domach chłopskich. Jest w niej plan chałupy z Bölzig. Z przodu dach opierał się na pięciu słupach, a pośrodku domu stał gruby murowany komin. [42](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) Czy ten dom jeszcze wtedy istniał, nie wiemy.
+
+W 1939 roku gmina miała 704 mieszkańców. [3](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) O latach wojny we wsi nic nie znaleźliśmy.
+
+## 1945–1989 · Tartak z dala od wsi
+
+W marcu 1945 roku Bielsko zajęła radziecka 19. armia, razem z Koczałą i [Łękinią](https://adamzorib.github.io/lekinia/). [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) We wrześniu 1947 roku mieszkało tu 68 rodzin polskich i 33 ukraińskie. Ukraińców wojsko wysiedliło z południowego wschodu Polski w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [62](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Skąd przyjechały polskie rodziny, nie wiemy. To największa luka w tej kronice.
+
+### Dwa tartaki, potem jeden
+
+Na liście zakładów, które w styczniu 1947 roku przejmowało państwo, są dwa tartaki z Bielska. Jeden należał do Guterberga, drugi do Brunona Knoppa. [44](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61) Został jeden, większy. Na początku 1968 roku był wśród najlepszych z czternastu tartaków swojego przedsiębiorstwa. Całe przedsiębiorstwo wysyłało wtedy deski do Wielkiej Brytanii, Francji i zachodnich Niemiec. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68757)
+
+![Dwa tartaki dla państwa](assets/tartaki1947.webp)
+
+Numery 1067 i 1068 na liście zakładów do przejęcia, ze stycznia 1947 roku. [44](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61)
+
+### Siedemset metrów
+
+W grudniu 1971 roku mieszkanka osady przy tartaku napisała do gazety. Mieszkało tam trzydzieści rodzin. Był sklep i stacja, ale w czasie deszczów i roztopów nie dało się tam dojechać. Mieszkańcy prosili kierownika tartaku, żeby naprawił drogę. Wysypano trochę trocin, ale to nic nie dało. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71465)
+
+„Kiedy ktoś zachoruje, to pogotowie nie podjeżdża bliżej niż do głównej drogi – i chorego trzeba nosić po 700 metrów”, pisała. „Prosimy o interwencję”. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71465) Odpowiedzi nie znaleźliśmy.
+
+### „Lasy wołają o pomoc”
+
+Piętnaście lat później przyjechał reporter. Tartak był drugi w województwie. Pracowało w nim ponad dziewięćdziesiąt osób, ale tego dnia brakowało co najmniej ośmiu i część maszyn stała. Do zepsutych pił nie było części. Drzewa były coraz cieńsze. „Obecnie wozimy do portu zapałki”, powiedział mistrz Edward Lubiński. „Lasy giną i wołają o pomoc”. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3476)
+
+Ludzie też odchodzili. Do tartaku nie było dojazdu ani autobusem, ani pociągiem. Z pobliskich wsi ostatnie połączenie z Miastkiem było o piętnastej, dokładnie wtedy, gdy kończyła się zmiana. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3476)
+
+## Od 1989 · Sołtys, kościół i kawałek ciasta
+
+### Kto uratuje kolej?
+
+Dawniej w Bielsku ładowano drewnem pięć albo sześć wagonów dziennie. W 1995 roku kolej postanowiła rozebrać tory od Słosinka do [Przechlewa](https://adamzorib.github.io/przechlewo/). Dyrektor tartaku Tadeusz Lisowski proponował, że sam da nowe podkłady. Kolej się nie zgodziła. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) W 2002 roku dzielnicowy mówił, że tartak to jedyny większy zakład w całym jego rejonie, czyli w pięciu sołectwach. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
+
+### Dwadzieścia lat
+
+W 2007 roku sołtysem został Kamil Reszke. Miał dwadzieścia lat i był najmłodszym sołtysem w powiecie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82042) Uczył się jeszcze informatyki i pracował w zakładach mięsnych. „Ludzie mnie we wsi znają. Byłem ministrantem, chodziłem po kolędzie”, mówił. „Głosowali na mnie głównie ludzie starsi. Tacy, co to mogliby być moimi dziadkami”. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049)
+
+Kłopoty miał dorosłe. Kanalizację planowano od kilkunastu lat. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) Ciężarówki miały obwodnicę, ale i tak jeździły przez środek wsi. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82042) Budowa kanalizacji i wodociągu ruszyła w kwietniu 2010 roku. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
+
+### Najpierw remiza, potem świetlica
+
+Do początku XXI wieku Bielsko nie miało własnego kościoła. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) Mszę odprawiano w remizie, później w świetlicy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) Budowę kościoła zaczęto jesienią 2003 roku. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) Pomagał tartak. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) We wrześniu 2007 roku kościół pobłogosławił biskup. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82263) Patronem został święty Florian, opiekun strażaków. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82608)
+
+Opis parafii z 2010 roku podaje inne lata budowy, 1995–1998. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82608) Może chodzić o wcześniejszą kaplicę w remizie. Trzymamy się tego, co mówiono w czasie budowy.
+
+### Czarny koń
+
+Jesienią 2007 roku w Koczale strażacy z całego powiatu ścigali się w zawodach. Wygrali ochotnicy z Bielska, ze straży przy tartaku. „To prawdziwy czarny koń tych zawodów”, powiedział zastępca komendanta. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82264) W maju 2010 roku dostali sztandar na sześćdziesięciolecie swojej straży. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82626)
+
+### Najdroższy kawałek ciasta
+
+W 2009 roku wieś urządziła festyn. Ciasta było chyba dziesięć blach. Został jeden kawałek. Ktoś wpadł na pomysł, żeby go zlicytować. Goście zrzucili się i kupili go za 550 złotych. „Chyba najdroższy kawałek ciasta w całej Polsce”, chwalił się sołtys. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
+
+### Krzyże w zaroślach
+
+„Wjeżdżających i wyjeżdżających z Bielska witają stare krzyże wystające z zarośli”, pisała gazeta w 2010 roku. To dwa dawne cmentarze, katolicki i ewangelicki. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631) Sołtys chciał posadzić tam drzewa i kwiaty, a na ewangelickim postawić tablicę. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) Czy to się udało, nie wiemy.
+
+W 2021 roku w Bielsku mieszkało 436 osób. [1](https://www.polskawliczbach.pl/wies_Bielsko_koczala_pomorskie)
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**26 VI 1662** — Młynarz Jakub Fenc dostaje ziemię nad jeziorem Belskim. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1748** — Spis: „Folwark Bielski” i ośmiu mieszkańców. [7](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+**1789** — Nowa osada królewska, trzynaście dymów. [9](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=161)
+
+**1858** — Sędzia zaczyna przyjeżdżać do wsi w wyznaczone dni. [12](https://www.digitale-sammlungen.de/de/view/bsb10509828?page=488)
+
+**1873** — Spór o wybór Johanna Dietza. [16](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286)
+
+**III 1886** — Fałszywa wiadomość o pięciorgu zamarzniętych dzieciach. [19](https://www.digitale-sammlungen.de/de/view/bsb11483475?page=89)
+
+**1886** — Państwo wykupuje prawa gospodarzy w lesie. [22](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=499)
+
+**około 1887** — Szkoła: 165 uczniów, Karl Orthmann i Paul Rendschmidt. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
+
+**IX 1889** — Oszust pokazuje pismo o posadzie w Bölzig. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836)
+
+**1899** — W Berlinie badają żołądki dwóch wron z Bölzig. [29](https://www.digitale-sammlungen.de/de/view/bsb12058985?page=326)
+
+**V 1900** — Gazety piszą o dwóch parach bliźniąt. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_110_163375)
+
+**27 VIII 1901** — Ogłoszenie o przetargu na budynki przystanku. [33](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1523)
+
+**1902** — Dworzec jest gotowy. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
+
+**1 XII 1910** — Spis: 760 mieszkańców. [35](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+**VII 1911** — Gazeta podaje, że w pożarze zginęła czternastolatka. [36](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1911-07-13_1)
+
+**23 IX 1924** — Pożar niszczy 31 zagród. [38](https://www.digitale-sammlungen.de/de/view/bsb00001162?page=982)
+
+**1 V 1927** — Szkoła ma 110 dzieci, szkoła w Hamrze 41. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+**III 1945** — Wieś zajmuje 19. armia. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+**14 I 1947** — Dwa tartaki na liście zakładów do przejęcia. [44](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61)
+
+**14 IX 1947** — 68 rodzin polskich i 33 ukraińskie. [62](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**XII 1971** — List o drodze i karetce. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71465)
+
+**XII 1986** — Reportaż z tartaku. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3476)
+
+**X 1995** — Decyzja o rozebraniu torów. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
+
+**2003** — Jesienią zaczyna się budowa kościoła. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
+
+**III 2007** — Gazeta pisze o dwudziestoletnim sołtysie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82042)
+
+**IX 2007** — Biskup błogosławi kościół. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82263)
+
+**Jesień 2007** — Strażacy z Bielska wygrywają zawody powiatowe. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82264)
+
+**2009** — Festyn i kawałek ciasta za 550 złotych. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Bielsku?
+
+*Gmina z osadami, od 1871 roku razem z Brill; w 2021 roku sama wieś*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1845 | 292 | 37 domów. [11](https://www.digitale-sammlungen.de/de/view/bsb11121972?page=632) |
+| 1867 | 528 | Podano przy spisie z 1871 roku. [15](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
+| 1871 | 554 | 336 ewangelików, 204 katolików, 14 Żydów. [15](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
+| 1885 | 589 | 70 domów. [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
+| 1890 | 576 | 18 Żydów. [27](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
+| 1895 | 589 | 351 ewangelików, 231 katolików, 7 Żydów. [26](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
+| 1905 | 653 | 387 ewangelików, 264 katolików, 2 Żydów. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
+| 1910 | 760 | 80 domów. [35](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 1925 | 594 | Rok po wielkim pożarze. [3](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 782 | Najpewniej w nowych granicach. [3](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 704 | Dane gminy. [3](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2021 | 436 | Spis powszechny. [1](https://www.polskawliczbach.pl/wies_Bielsko_koczala_pomorskie) |
+
+### Imiona i nazwiska
+
+**Jakub Fenc** — młynarz z Hamra, 1662 rok
+
+**Joanna Katarzyna Leszczyńska** — starościna człuchowska
+
+**Jergie Zych, Martyn Lic i sześciu innych** — mieszkańcy folwarku, 1748 rok
+
+**Johann Dietz** — dwaj wyborcy o tym samym nazwisku, 1873 rok
+
+**Trabandt** — przewodniczący wyborów
+
+**Carl Wilhelm Brüske** — gospodarz
+
+**Karl Orthmann i Paul Rendschmidt** — nauczyciele, około 1887 roku
+
+**Johannes Müller** — oszust, udawał nauczyciela
+
+**Becker** — gospodarz; drugi Becker był tartacznikiem
+
+**Guterberg i Bruno Knopp** — dawni właściciele tartaków
+
+**Edward Lubiński** — mistrz w tartaku, 1986 rok
+
+**Tadeusz Lisowski** — dyrektor tartaku
+
+**Kamil Reszke** — sołtys od 2007 roku
+
+### Gdzie szukać śladów rodziny?
+
+Szukaj zestawu *Bölzig, Kreis Schlochau*. Starsze źródła piszą też *Bölsk*, *Boelsk* i *Bielsk*. [9](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=161) [4](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/) [27](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) Nie myl wsi z miastem Bielsko-Biała, z Belzig w Brandenburgii ani z jeziorem Bielsko koło Białego Boru.
+
+Urząd stanu cywilnego był w Koczale, po niemiecku Flötenstein. Tam należeli też katolicy. [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [35](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Ewangelicy zmieniali parafie: Pakotulsko, Sąpolno, Przechlewo, w 1900 roku Dźwierzno, na końcu Koczała. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [25](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=38) [32](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=192) [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) Akta sądowe sprzed 1879 roku powstawały w Białym Borze, późniejsze w Człuchowie. [10](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17) [17](https://www.digitale-sammlungen.de/de/view/bsb11383397?page=467)
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [63](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcia wsi sprzed pożaru w 1924 roku i z odbudowy. Fotografie tartaku, stacji i osady przy tartaku. Zdjęcia z budowy kościoła i z festynów. Najbardziej brakuje wspomnień pierwszych osadników z lat 1945–1950.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Bielskiem. Możesz przełączać polskie i niemieckie podpisy.
+
+### Bielsko (Bölzig)
+
+W 1910 roku 80 domów i 760 mieszkańców. [35](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+### Stacja (Bf. Bölzig)
+
+Osada z dala od wsi. W 1971 roku mieszkało tu trzydzieści rodzin. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71465)
+
+### Bryle (Brill)
+
+W 1748 roku „pustkowie Bryl”, w 1871 roku 22 mieszkańców. [7](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) [15](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496)
+
+### Hamer (Hammer)
+
+Stąd był młynarz, który w 1662 roku dostał ziemię nad jeziorem Belskim. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Jezioro Mariensee (Mariensee)
+
+Może to dawne jezioro Belskie. Na mapie z około 1800 roku w tej okolicy jest jezioro bez nazwy. [4](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/) [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg)
+
+### Potoki (Pothaken)
+
+Kilka zagród na zachód od stacji. Dziś należą do sołectwa Bielsko. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
+
+### Koczała (Flötenstein)
+
+Parafia katolicka i urząd stanu cywilnego dla Bielska. [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
+
+### Łękinia (Lanken)
+
+W marcu 1945 roku zajęła ją ta sama 19. armia. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+### Załęże (Flemmingsort)
+
+Też zajęte w marcu 1945 roku. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) [61](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+
+**Kroniki okolicy** [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Starzno](https://adamzorib.github.io/starzno/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Bielsko na mapie z 1934 roku
+
+Zaczynamy na stacji i idziemy przez tartak do wsi. Część miejsc może być prywatna.
+
+### Stacja (Bf. Bölzig)
+
+Dworzec był gotowy w 1902 roku. Tory postanowiono rozebrać w 1995 roku. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
+
+### Tartak (S.W.)
+
+Skrót „S.W.” znaczy tartak, „Sägewerk”. Przed wojną były tu dwa zakłady. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3476)
+
+### Wybudowanie (zu Bölzig)
+
+Samotna zagroda, która należała do wsi. W 1911 roku pożar na takim wybudowaniu zabił czternastolatkę. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) [36](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1911-07-13_1)
+
+### Wjazd od północy ()
+
+Kilka zagród po drugiej stronie mokrej doliny. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg)
+
+### Główna ulica (Dorfstraße)
+
+W 1924 roku ogień przeszedł przez prawie całą wieś w jakiś kwadrans. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) [38](https://www.digitale-sammlungen.de/de/view/bsb00001162?page=982)
+
+### Cmentarz (Friedhof)
+
+Mapa pokazuje cmentarz przy drodze na południe. W 2010 roku po starych cmentarzach zostały krzyże w zaroślach. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
+
+### Mokre łąki (Wiesen)
+
+Dolinę na wschód od wsi pocięto rowami. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg)
+
+### Bryle (Brill)
+
+Osobna osada. W 1789 roku miała dwa dymy. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) [9](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=161)
+
+## Bölzig im Kreis Schlochau
+
+Bielsko, bis 1945 Bölzig, liegt südöstlich von Koczała (Flötenstein). 1662 wird der See „Belskie“ erwähnt, 1748 ein Vorwerk mit acht namentlich genannten Bewohnern. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [7](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) 1789 hieß der Ort „Bölsk“ und galt als königliche Neusasserei mit 13 Feuerstellen. [9](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=161)
+
+Am 23. September 1924 brannten 31 von 60 Gehöften nieder, 171 Personen wurden obdachlos. [38](https://www.digitale-sammlungen.de/de/view/bsb00001162?page=982) Am Bahnhof, fast zwei Kilometer nördlich des Dorfes, arbeiteten zwei Sägewerke. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) [44](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61)
+
+Einwohner: 554 im Jahr 1871, 589 im Jahr 1885, 760 im Jahr 1910, 704 im Jahr 1939. [15](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [35](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [3](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+Zur Familienforschung: Standesamt und katholische Pfarrei Flötenstein. Die evangelische Zugehörigkeit wechselte: Pagdanzig, Sampohl, Prechlau, 1900 Darsen, zuletzt Flötenstein. [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) [25](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=38) [32](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=192) [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [Bielsko w liczbach](https://www.polskawliczbach.pl/wies_Bielsko_koczala_pomorskie) · PL  
+   Spis z 2021 r.: 436 osób, 222 kobiety i 214 mężczyzn; 158 gospodarstw domowych w 2002 r. — Opracowanie wtórne · odczyt XII 2026
+
+2. [Flötenstein, strona o gminach powiatu Schlochau](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) · DE  
+   Akapit „Bölzig”: położenie wśród lasów, gospodarstwa w 1939 r., dworzec 1902, szosa 1905, poczta 1908, telefon 1912, pożar 27 zagród w 1924 r., przysiółki. — Opracowanie wtórne · odczyt XII 2026
+
+3. [M. Rademacher, Deutsche Verwaltungsgeschichte, Kreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy Bölzig: 594 w 1925 r., 782 w 1933 r., 704 w 1939 r. — Opracowanie wtórne · odczyt XII 2026
+
+4. [F. L. von Schroetter, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, ark. XIV, zdjęcia z lat 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/) · MAPA  
+   „Boelsk”, obok „Brill”, a między wsią i Hammer spore jezioro bez nazwy. — Odczyt ze skanu · XII 2026
+
+5. [Meßtischblatt 785 (2168) Bölzig, 1:25 000, zdjęcie 1931, wydanie 1934](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) · MAPA  
+   Wieś, dworzec z tartakiem („S.W.”) półtora kilometra na północ, Brill, Schwanenbruch, Pothaken, Mariensee, mokre łąki pod wsią. — Odczyt ze skanu · XII 2026
+
+6. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
+   S. 128 (obraz 150), nr 108: przywilej z 26 VI 1662 dla młynarza z Hammer na „sztukę pustyni nad jeziorem Belskim”. Przypis: w 1868 r. młyn należał do związku szkolnego Bölzig. — Tekst rozpoznany maszynowo · XII 2026
+
+7. [P. Panske, inwentarz starostwa człuchowskiego z 1748 r.](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) · PL  
+   S. 208, 222 i 228 (obrazy 218, 232, 238): „Folwark Bielski, nad jeziorem Bielskiem, z pustkowiem Bryl”, ośmiu ludzi z nazwiska, 251 fl. 12 gr; barcie w Belsku. — Odczyt ze skanu · XII 2026
+
+8. [G. Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=91) · DE  
+   S. 81 (obraz 91): w Bölzig siedzą sami chłopi czynszowi, sołtysa nie ma. — Tekst rozpoznany maszynowo · XII 2026
+
+9. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. 2, Marienwerder 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=161) · DE  
+   S. 13 i 17 wykazu (obrazy 161 i 165): „Bölsk, Königl. Neusaaßerei”, 13 dymów, i „Brill, Königl. Neusaaßerei”, 2 dymy; amt Hammerstein. — Odczyt ze skanu · XII 2026
+
+10. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1850](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17) · DE  
+   „Bölzig nebst Brill” w okręgu sądowym Baldenburg. — Tekst rozpoznany maszynowo · XII 2026
+
+11. [Topographisch-statistisch-historisches Lexikon von Deutschland, 1845](https://www.digitale-sammlungen.de/de/view/bsb11121972?page=632) · DE  
+   Bölzig: 37 domów, 292 mieszkańców. — Tekst rozpoznany maszynowo · XII 2026
+
+12. [Justiz-Ministerial-Blatt, 2 XII 1859](https://www.digitale-sammlungen.de/de/view/bsb10509828?page=488) · DE  
+   Sprawozdanie sądów za 1858 rok: nowe roki sądowe w Bölzig „für Erleichterung des Geschäftsverkehrs im Interesse des Publikums”. — Tekst rozpoznany maszynowo · XII 2026
+
+13. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1867](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=448) · DE  
+   Nauczyciel Orthmann w Bölzig. — Tekst rozpoznany maszynowo · XII 2026
+
+14. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, Danzig 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) · DE  
+   S. 126–127 (obrazy n207–n208), nr 19: 3492,96 morgi, 100 budynków, 46 domów, 387 osób, 225 ewangelików i 151 katolików; parafie Pagdanzig i Flötenstein, własny związek szkolny. — Odczyt ze skanu · XII 2026
+
+15. [Die Gemeinden und Gutsbezirke der Provinz Preußen, spis z 1 XII 1871](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
+   S. 482–483 (obrazy 496–497), nr 9: 554 osoby, 58 domów, 100 gospodarstw domowych, 528 osób w 1867 r.; Bölzig 532 i Brill 22 osoby. — Odczyt ze skanu · XII 2026
+
+16. [Stenographische Berichte des Preußischen Hauses der Abgeordneten, 1874, wybory w powiecie Schlochau](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286) · DE  
+   Okręg nr 15, Bölzig: dwaj wyborcy Johann Dietz, półrolnik i chałupnik; 16 głosów z 31, jeden oddany przez nieuprawnionego. — Odczyt ze skanu · XII 2026
+
+17. [Gesetzsammlung für die Königlich-Preußischen Staaten, 1879](https://www.digitale-sammlungen.de/de/view/bsb11383397?page=467) · DE  
+   Gmina Bölzig przechodzi z okręgu sądu Baldenburg do sądu w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+18. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) · DE  
+   S. 158–159 (obrazy 172–173), nr 8: 1006 ha, 70 domów, 113 gospodarstw domowych, 589 osób, 317 ewangelików, 257 katolików, 15 Żydów; parafia ewangelicka Sampohl, katolicka Flötenstein. — Odczyt ze skanu · XII 2026
+
+19. [Traun-Alz-Salzachbote, zima 1886](https://www.digitale-sammlungen.de/de/view/bsb11483475?page=89) · DE  
+   Fałszywa wiadomość za „Geselligerem”: pięcioro uczniów zamarzło w drodze do szkoły w Bölzig. — Tekst rozpoznany maszynowo · XII 2026
+
+20. [Katholische Schulzeitung, 1886](https://www.digitale-sammlungen.de/de/view/bsb11519451?page=117) · DE  
+   Ta sama fałszywa wiadomość z długim, łzawym komentarzem. — Tekst rozpoznany maszynowo · XII 2026
+
+21. [Kladderadatsch, rocznik 39, 1886](https://www.digitale-sammlungen.de/de/view/bsb11464400?page=62) · DE  
+   Sprostowanie: dzieci żyją, „noch eben so unverfroren […], wie der Reporter”. — Odczyt ze skanu · XII 2026
+
+22. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=499) · DE  
+   Wykup praw gospodarzy z Bölzig w lasach państwowych: spadkobiercy Carla Wilhelma Brüske 357,80 marki, małżonkowie Trapp 553 marki. — Odczyt ze skanu · XII 2026
+
+23. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1889](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=218) · DE  
+   Nauczyciel Orthmann na emeryturze; w urzędzie stanu cywilnego zastępuje go młynarz Paul Berndt z Hammer. — Tekst rozpoznany maszynowo · XII 2026
+
+24. [Thorner Ostdeutsche Zeitung, 14 III 1890](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836) · DE  
+   Proces oszusta Johannesa Müllera: sfałszowane pismo rządu o posadzie w Bölzig od 15 IX 1889. — Tekst rozpoznany maszynowo · XII 2026
+
+25. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1892](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=38) · DE  
+   Ewangelicy z Bölzig przechodzą z parafii Pagdanzig do nowej parafii Prechlau. — Tekst rozpoznany maszynowo · XII 2026
+
+26. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+   S. 156–157 (obrazy 172–173), nr 8: 1008,3 ha, 68 domów, 108 gospodarstw domowych, 589 osób, 351 ewangelików, 231 katolików, 7 Żydów; obie parafie Flötenstein. — Odczyt ze skanu · XII 2026
+
+27. [S. Ramułt, Statystyka ludności kaszubskiej, Kraków 1899, liczby z 1890 r.](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
+   S. 176 (obraz 376), nr 5: „Bielsk (n. Bölzig)”, 576 osób, 301 ewangelików i 256 katolików niemieckich, 1 Kaszub ewangelik, 18 Żydów. — Odczyt ze skanu · XII 2026
+
+28. [Der Gesellige, Graudenzer Zeitung, 18 XI 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_272_257835) · DE  
+   Siedem dni sądowych w Bölzig w 1897 r., od 13 lutego do 4 grudnia. — Tekst rozpoznany maszynowo · XII 2026
+
+29. [Arbeiten aus der Biologischen Abteilung für Land- und Forstwirtschaft, 1900](https://www.digitale-sammlungen.de/de/view/bsb12058985?page=326) · DE  
+   Badania żołądków wron z lat 1896–1899; część ptaków nadesłano z „Abbau Bölzig”. — Tekst rozpoznany maszynowo · XII 2026
+
+30. [Neuer Anzeiger, Ichenhausen, 1900](https://www.digitale-sammlungen.de/de/view/bsb12042220?page=217) · DE  
+   „Zweimal Zwillinge”: obaj nauczyciele w Bölzig mają tej samej nocy bliźnięta, a radca szkolny zastaje zamkniętą szkołę. — Odczyt ze skanu · XII 2026
+
+31. [Thorner Presse, V 1900, nr 110](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_110_163375) · DE  
+   Pierwsza wersja opowieści o bliźniętach, z Człuchowa, 6 maja. — Tekst rozpoznany maszynowo · XII 2026
+
+32. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=192) · DE  
+   Ewangelicy z Bölzig w nowym okręgu parafialnym Darsen, potem Flötenstein. — Tekst rozpoznany maszynowo · XII 2026
+
+33. [Zentralblatt der Bauverwaltung, Anzeiger, 21, 1901](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1523) · DE  
+   Przetarg z 27 VIII 1901 na budynki przystanków Neu-Braa, Bölzig i Flötenstein; oferty do 13 IX, godz. 11; dalej (obraz 1894, OCR) studnie. — Odczyt ze skanu · XII 2026
+
+34. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) · DE  
+   S. 110–111, nr 8: 653 osoby, 72 domy, 387 ewangelików, 264 katolików i 2 Żydów, język niemiecki; parafie, urząd stanu cywilnego i obwód Flötenstein. — Odczyt ze skanu · XII 2026
+
+35. [Gemeindelexikon, spis z 1 XII 1910, powiat Schlochau](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
+   S. 52 (obraz n61), nr 8: 760 osób, 80 domów, 1028,1 ha; 414 ewangelików, 340 katolików, 6 Żydów. — Odczyt ze skanu · XII 2026
+
+36. [Scranton Wochenblatt, 13 VII 1911](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1911-07-13_1) · DE  
+   Pożar na wybudowaniach Bölzig: ginie czternastoletnia siostra gospodarza Beckera. — Tekst rozpoznany maszynowo · XII 2026
+
+37. [Scranton Wochenblatt, 14 IX 1911](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1911-09-14_1) · DE  
+   Tartacznik Becker z Bölzig przejechany na dworcu w Rummelsburgu. — Tekst rozpoznany maszynowo · XII 2026
+
+38. [Coburger Zeitung, 26 IX 1924, nr 227](https://www.digitale-sammlungen.de/de/view/bsb00001162?page=982) · DE  
+   „Die Brandkatastrophe von Bölzig”: 31 zagród, 44 rodziny, 171 osób bez dachu. — Odczyt ze skanu · XII 2026
+
+39. [Münchner Neueste Nachrichten, 25 IX 1924](https://www.digitale-sammlungen.de/de/view/bsb00133585?page=591) · DE  
+   Pierwsza wiadomość: około 40 zagród i 80 budynków, spłonęły całe zbiory. — Tekst rozpoznany maszynowo · XII 2026
+
+40. [Allgemeine Zeitung, 26 IX 1924](https://www.digitale-sammlungen.de/de/view/bsb00085861?page=599) · DE  
+   Ta sama pierwsza wiadomość. — Tekst rozpoznany maszynowo · XII 2026
+
+41. [Wykaz szkół Grenzmark Posen-Westpreußen, stan z 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) · DE  
+   S. 70, nr 39 i 40: Bölzig, szkoła wspólna, 3 klasy, 3 nauczycieli, 110 dzieci; Bölzig-Hammer, 1 klasa, 41 dzieci. — Odczyt ze skanu · XII 2026
+
+42. [Das Bauernhaus der nördlichen Grenzmark, 1938](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) · DE  
+   Tabl. 2 (obraz 30): rzut chałupy z Bölzig z podcieniem na pięciu słupach i murowanym trzonem komina pośrodku. — Odczyt ze skanu · XII 2026
+
+43. [Głos Słupski, 24 II 1970, nr 55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarz marca 1945 r.: Bielsko zajęte razem z Koczałą, Łękinią, Trzyńcem i Załężem przez 19. armię. — Tekst rozpoznany maszynowo · XII 2026
+
+44. [Szczeciński Dziennik Wojewódzki nr 1, 14 I 1947](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61) · PL  
+   Obraz 8, poz. 1067–1068: „Tartak, Bolzig, Bielsko Pom.”, dwa zakłady do przejęcia, dawni właściciele Guterberg i Bruno Knopp. — Odczyt ze skanu · XII 2026
+
+45. [Szczeciński Dziennik Wojewódzki nr 7, 28 IV 1947](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) · PL  
+   S. 251 (obraz 13), wykaz nazw: „Bielsko, -ka, bielski – Bölzig”. — Tekst rozpoznany maszynowo · XII 2026
+
+46. [Głos Słupski, XII 1971, nr 348](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71465) · PL  
+   List mieszkanki osady przy tartaku: 30 rodzin, droga nieprzejezdna w czasie deszczów i roztopów, chorych nosi się 700 metrów do karetki. — Tekst rozpoznany maszynowo · XII 2026
+
+47. [Głos Pomorza, XII 1986, nr 280](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3476) · PL  
+   „Lasy »wołają« o pomoc”: reportaż z tartaku w Bielsku, eksport, zużyte traki, braki ludzi, ostatnie połączenie z Miastkiem o piętnastej. — Tekst rozpoznany maszynowo · XII 2026
+
+48. [Głos Pomorza, X 1995, nr 233](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) · PL  
+   Rozbiórka linii Słosinko–Przechlewo; tartak chciał wymienić podkłady na własny koszt. — Tekst rozpoznany maszynowo · XII 2026
+
+49. [Głos Słupski, 10 IV 1968, nr 87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68757) · PL  
+   Tartak w Bielsku wśród najlepszych z czternastu w pierwszym kwartale; tarcica całego przedsiębiorstwa do Wielkiej Brytanii, Francji i NRF. — Tekst rozpoznany maszynowo · XII 2026
+
+50. [Dziennik Człuchowski, 6 IX 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416) · PL  
+   Bezrobocie; Poltarex jedynym większym zakładem. — Tekst rozpoznany maszynowo · XII 2026
+
+51. [Dziennik Człuchowski, IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) · PL  
+   Ks. Józef Oleski: budowę kościoła zaczęto jesienią 2003 r.; plan pierwszej pasterki. — Tekst rozpoznany maszynowo · XII 2026
+
+52. [Dziennik Człuchowski, 2 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82042) · PL  
+   Dwudziestoletni sołtys Kamil Reszke; tiry omijają obwodnicę i jadą przez wieś. — Tekst rozpoznany maszynowo · XII 2026
+
+53. [Dziennik Człuchowski, 20 IV 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) · PL  
+   „Sołtys z rekordem kraju”: rozmowa z sołtysem i radnym, budowa kościoła, dwa stare cmentarze. — Tekst rozpoznany maszynowo · XII 2026
+
+54. [Dziennik Człuchowski, 28 IX 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82263) · PL  
+   Biskup błogosławi kościół w Bielsku. — Tekst rozpoznany maszynowo · XII 2026
+
+55. [Dziennik Człuchowski, 5 X 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82264) · PL  
+   OSP z Bielska wygrywa zawody powiatowe jako „czarny koń”. — Tekst rozpoznany maszynowo · XII 2026
+
+56. [Dziennik Człuchowski, 19 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82608) · PL  
+   Opis parafii w Koczale: kościół św. Floriana w Bielsku na miejscu remizy, odpust 4 maja; podane inne daty budowy. — Tekst rozpoznany maszynowo · XII 2026
+
+57. [Dziennik Człuchowski, 14 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82626) · PL  
+   Sztandar na sześćdziesięciolecie zakładowej straży „Poltarex Tartak Bielsko”. — Tekst rozpoznany maszynowo · XII 2026
+
+58. [Dziennik Człuchowski, 18 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631) · PL  
+   Cykl o sołectwach: Bielsko, dwie części wsi, czytelnia, plac zabaw, ciasto za 550 zł, cmentarze w zaroślach, kanalizacja. — Tekst rozpoznany maszynowo · XII 2026
+
+59. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1898](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=26) · DE  
+   „Paritätische Schule zu Bölzig”: szkoła wspólna dla obu wyznań, z wyznaczonym nadzorcą. — Tekst rozpoznany maszynowo · XII 2026
+
+60. [B. Pompecki, Schul-Schematismus der Provinz Westpreußen, Gdańsk 1887, s. 117](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) · DE  
+   Bölzig: szkoła dwuklasowa dla obu wyznań, 165 uczniów, Karl Orthmann (ur. 19 I 1822) i Paul Rendschmidt (ur. 1 VII 1866). — Odczyt ze skanu · XII 2026
+
+61. [Meßtischblatt 1∶25 000, arkusz 2068 Flötenstein, wydanie 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) · MAPA  
+   Okolica na północ od wsi: Flötenstein, Lanken, Flemmingsort, Grenzort. — Odczyt ze skanu · XII 2026
+
+62. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: Bielsko: 68 rodzin polskich i 33 ukraińskie. — Odczyt ze skanu · XII 2026
+
+63. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Gazety po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Brakuje źródeł o wojnie, a o pierwszych osadnikach wiemy mało. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
