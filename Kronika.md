@@ -68,6 +68,18 @@ Potem przewodniczący Trabandt sam doniósł o błędzie. Za nieobecnego wyborc
 
 Fragment przemówienia o wyborach w Bölzig ze stenogramu pruskiego sejmu. [16](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286)
 
+### Choroba z Berlina
+
+Młody mężczyzna pracował w Berlinie razem z dwiema siostrami. W 1879 roku wrócił do Bölzig i zachorował, jako pierwszy we wsi. Potem zachorowały obie siostry i jeszcze ktoś z tego samego domu. Był to tyfus plamisty. [75](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43) Tę chorobę przenoszą wszy. [76](https://pl.wikipedia.org/wiki/Tyfus_plamisty)
+
+Zachorowało ponad pięćdziesiąt osób. Dwadzieścia umarło. W styczniu 1880 roku było jeszcze sześć nowych zachorowań, ale ci ludzie wyzdrowieli. [75](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43)
+
+![Raport o tyfusie](assets/u_tyfus1879.webp)
+
+Fragment urzędowego opracowania. W pierwszym wierszu: „Das Dorf Bölzig mit 400 Einwohnern”, czyli wieś Bielsko z 400 mieszkańcami. [75](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43)
+
+Raport podaje, że wieś miała wtedy czterystu mieszkańców. Spis z 1871 roku naliczył ich więcej, 554. [15](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) Nazwisk zmarłych raport nie wymienia.
+
 ### Dzieci, które nie zamarzły
 
 W marcu 1886 roku gazety od Prus po Bawarię podały straszną wiadomość. W Bölzig pięcioro dzieci zamarzło w drodze do szkoły. Pierwsza miała to napisać gazeta z Grudziądza. [19](https://www.digitale-sammlungen.de/de/view/bsb11483475?page=89) Pismo dla nauczycieli dopisało od siebie łzy, zimno i szczękanie zębami. [20](https://www.digitale-sammlungen.de/de/view/bsb11519451?page=117)
@@ -251,6 +263,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1873** — Spór o wybór Johanna Dietza. [16](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286)
 
 **III 1886** — Fałszywa wiadomość o pięciorgu zamarzniętych dzieciach. [19](https://www.digitale-sammlungen.de/de/view/bsb11483475?page=89)
+
+**1879** — Tyfus plamisty: ponad 50 chorych, 20 zmarłych. [75](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43)
 
 **1886** — Państwo wykupuje prawa gospodarzy w lesie. [22](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=499)
 
@@ -680,6 +694,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 74. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
    S. XXVIII: „Die Dorfschule zu Bölzig”. — Odczyt ze skanu · XII 2026
+
+75. [A. Guttstadt, Flecktyphus und Rückfallfieber in Preussen, Berlin 1882](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43) · DE  
+   S. 37: „Das Dorf Bölzig mit 400 Einwohnern ist im Jahre 1879 heimgesucht worden”. Ponad 50 chorych, 20 zmarłych, w styczniu 1880 sześć nowych zachorowań. — Odczyt ze skanu · XII 2026
+
+76. [Hasło „Tyfus plamisty”, Wikipedia](https://pl.wikipedia.org/wiki/Tyfus_plamisty) · PL  
+   Choroba przenoszona przez wszy. — Odczyt · XII 2026
 
 ## O opracowaniu
 
