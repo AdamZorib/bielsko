@@ -154,6 +154,10 @@ Pierwsze doniesienia mówiły o około czterdziestu zagrodach, trzech czwartych
 
 Trzy lata po pożarze szkoła w Bölzig miała trzy klasy i trzech nauczycieli. Chodziło do niej 110 dzieci, równo 55 chłopców i 55 dziewcząt. Druga szkoła, w Hamrze, miała 41 dzieci. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
+### Jak mówiono w Bölzig
+
+W 1935 roku Fritz Tita opisał niemiecką gwarę okolic Bobolic. Bielsko leżało na jej skraju. Zamiast „a” mówiono tu „au”. Ojciec, po niemiecku „Vater”, to był „faudä”. Woda, „Wasser”, to „wautä”. [73](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262/page/n34)
+
 ### Dom z podcieniem
 
 W 1938 roku wydano książkę o dawnych domach chłopskich. Jest w niej plan chałupy z Bölzig. Z przodu dach opierał się na pięciu słupach, a pośrodku domu stał gruby murowany komin. [42](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) Czy ten dom jeszcze wtedy istniał, nie wiemy. W 1929 roku do niemieckiego towarzystwa miłośników drzew należał pomocnik leśniczego z Bölzig o nazwisku Kudssus. [72](https://archive.org/details/DDG_MV_1929)
@@ -662,6 +666,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 72. [Niemieckie Towarzystwo Dendrologiczne, spis członków, 1929](https://archive.org/details/DDG_MV_1929) · DE  
    Kudssus, pomocnik leśniczego w lasach państwowych, Bölzig, Kr. Schlochau. — Tekst rozpoznany maszynowo · XII 2026
+
+73. [F. Tita, Die Bublitzer Mundart, Unser Pommerland 20, 1935, z. 3/4](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262/page/n34) · DE  
+   S. 125: gwara w Bölzig, Flötenstein, Lanken, Penkuhl i Eickfier; faudä, mauke, wautä. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
