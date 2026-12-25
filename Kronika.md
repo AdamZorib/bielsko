@@ -347,7 +347,7 @@ W marcu 1945 roku zajęła ją ta sama 19. armia. [43](https://bibliotekacyfro
 
 Też zajęte w marcu 1945 roku. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) [61](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
 
-**Kroniki okolicy** [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Starzno](https://adamzorib.github.io/starzno/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Koczała](https://adamzorib.github.io/koczala/) · [Rudniki](https://adamzorib.github.io/rudniki/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Starzno](https://adamzorib.github.io/starzno/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Bielsko na mapie z 1934 roku
 
