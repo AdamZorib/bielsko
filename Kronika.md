@@ -22,7 +22,7 @@ W 1748 roku urzędnik spisywał majątek starostwa. Zapisał „Folwark Bielsk
 
 Wpis o „Folwarku Bielskim, nad jeziorem Bielskiem” w inwentarzu starostwa człuchowskiego. Przedruk Pawła Panskego. [7](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
-Co roku przynosili starostwu 251 florenów i 12 groszy. [7](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) W tutejszym borze trzymano też pszczoły, w dziuplach drzew. [7](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) W 1772 roku, kiedy przyszli Prusacy, mieszkali tu sami chłopi na czynszu. Sołtysa nie mieli. [8](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=91)
+Co roku przynosili starostwu 251 florenów i 12 groszy. [7](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) W tutejszym borze trzymano też pszczoły, w dziuplach drzew. [7](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) W królewskich spisach Bölzig i Bryl pojawiają się pierwszy raz w 1765 roku. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99) W 1772 roku, kiedy przyszli Prusacy, mieszkali tu sami chłopi na czynszu. Sołtysa nie mieli. [8](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=91)
 
 ## 1772–1871 · Nowa osada królewska
 
@@ -39,6 +39,16 @@ Mapa z pomiarów z lat 1796–1802. Obok wsi widać „Brill”, a między ws
 Po sprawiedliwość trzeba było jechać do [Białego Boru](https://adamzorib.github.io/bialy-bor/). [10](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17) W 1858 roku sędzia zaczął w wyznaczone dni przyjeżdżać do Bölzig. Urzędowe sprawozdanie podaje powód: miało być łatwiej załatwiać sprawy, „w interesie publiczności”. [12](https://www.digitale-sammlungen.de/de/view/bsb10509828?page=488) Na 1897 rok zaplanowano siedem takich dni. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_272_257835)
 
 Kościoła wieś nie miała. Według książki z 1868 roku katolicy należeli do parafii w Koczale, a ewangelicy do [Pakotulska](https://adamzorib.github.io/pakotulsko/). Szkoła była na miejscu. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
+
+### Numer 768
+
+18 sierpnia 1870 roku, w wojnie z Francją, 3. Pułk Gwardii Pieszej walczył w bitwie pod Saint-Privat. Na liście jego rannych pod numerem 768 jest Friedrich Leopold Hinz z Bölzig. [65](https://www.digitale-sammlungen.de/de/view/bsb11532859?page=578)
+
+![Numer 768](assets/ranny1870.webp)
+
+Friedrich Leopold Hinz z Bölzig na liście rannych spod Saint-Privat. [65](https://www.digitale-sammlungen.de/de/view/bsb11532859?page=578)
+
+Przy niektórych nazwiskach dopisano, że ranny potem zmarł. Przy Hinzu nic takiego nie ma. [65](https://www.digitale-sammlungen.de/de/view/bsb11532859?page=578) Pewnie więc przeżył. Czy wrócił do wsi, nie wiemy.
 
 ## 1871–1918 · Mróz, bliźnięta i pociąg
 
@@ -76,6 +86,26 @@ We wrześniu 1889 roku oszust Johannes Müller pokazał teściowi, leśniczemu 
 
 Prawdziwi nauczyciele uczyli w jednej szkole dzieci obu wyznań. [59](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=26) W 1890 roku we wsi mieszkało 576 osób: 302 ewangelików, 256 katolików i osiemnastu Żydów. [27](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
+### Młocarnia i wóz
+
+W grudniu 1889 roku gazeta podała wiadomość z Bölzig. W leśniczówce Kaltfließ ludzie pracowali przy młocarni. Walec maszyny tak poranił jednemu z nich prawą rękę, że trzeba było ją amputować. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.305.8452559)
+
+Rok później robotnik z Bölzig zwoził swoje drewno na opał. Podszedł za blisko do ciężkiego wozu i upadł. Przejechały po nim oba tylne koła. Umarł tego samego dnia. Gazeta nazwała go tylko „H.”. [68](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_002_245413)
+
+### Konie przed karczmą
+
+W styczniu 1892 roku gazeta z Torunia opisała stratę gospodarza z Bölzig. Cały dzień woził długie pnie, bo dobrze za to płacono. Potem stanął przed miejscową karczmą. W ciepłej izbie pił wódkę i grał w karty, a jego dwa konie wiele godzin stały na najtęższym mrozie. [64](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72230861/page/n2)
+
+![„Dotkliwa strata”](assets/konie1892.webp)
+
+Wiadomość o dwóch koniach gospodarza z Bölzig w toruńskiej gazecie, 28 stycznia 1892 roku. [64](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72230861/page/n2)
+
+Głodne zwierzęta ruszyły w drogę same i weszły w bagno. Gospodarz znalazł je dopiero następnego dnia rano. Były zamarznięte. „Dotkliwa, ale sprawiedliwa kara!”, skończyła gazeta. Nazwiska gospodarza nie podała. [64](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72230861/page/n2)
+
+### Szosa nie dla Bölzig
+
+W 1893 roku zaczęto przygotowania do budowy szosy z Pakotulska przez Koczałę do Białego Boru. Mieszkańcy [Przechlewa](https://adamzorib.github.io/przechlewo/) chcieli, żeby poszła przez Bölzig. Łatwiej byłoby wtedy wozić drewno z państwowego lasu. Sejmik powiatowy odmówił, bo wyszłoby dużo drożej. Przechlewo wysłało więc petycję „z wieloma podpisami”. [69](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_188_246258) Odpowiedzi nie znaleźliśmy.
+
 ### Wrony numer 697 i 698
 
 Pod koniec XIX wieku uczeni w Berlinie sprawdzali, co jedzą wrony. W trzy lata zajrzeli do żołądków ponad trzech tysięcy ptaków. Dwa z nich, o numerach 697 i 698, przysłano z wybudowań Bölzig, czyli z zagród poza wsią. [29](https://www.digitale-sammlungen.de/de/view/bsb12058985?page=326)
@@ -94,7 +124,7 @@ Historię wydrukowały gazety od Torunia po Bawarię. [31](https://archive.org/d
 
 ### Stacja w lesie
 
-W sierpniu 1901 roku kolej szukała firm, które postawią budynki na przystankach w Nowej Brdzie, Bölzig i Koczale. [33](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1523) Rok później dworzec był gotowy. Potem przyszły szosa, poczta i w 1912 roku pierwszy telefon. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) Stacja stanęła z dala od wsi, pod lasem. Przy niej wyrosły tartaki. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3476)
+W sierpniu 1901 roku kolej szukała firm, które postawią budynki na przystankach w Nowej Brdzie, Bölzig i Koczale. [33](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1523) Otwarcie stacji w Koczale, Bölzig i Nowej Brdzie zapowiedziano na 1 października 1902 roku. Na początku miały przyjmować tylko towar, i to całymi wagonami. [70](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357313/page/n1) Potem przyszły szosa, poczta i w 1912 roku pierwszy telefon. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) Stacja stanęła z dala od wsi, pod lasem. Przy niej wyrosły tartaki. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3476)
 
 ![Budynki na trzech przystankach](assets/przetarg1901.webp)
 
@@ -126,9 +156,13 @@ Trzy lata po pożarze szkoła w Bölzig miała trzy klasy i trzech nauczycieli
 
 ### Dom z podcieniem
 
-W 1938 roku wydano książkę o dawnych domach chłopskich. Jest w niej plan chałupy z Bölzig. Z przodu dach opierał się na pięciu słupach, a pośrodku domu stał gruby murowany komin. [42](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) Czy ten dom jeszcze wtedy istniał, nie wiemy.
+W 1938 roku wydano książkę o dawnych domach chłopskich. Jest w niej plan chałupy z Bölzig. Z przodu dach opierał się na pięciu słupach, a pośrodku domu stał gruby murowany komin. [42](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) Czy ten dom jeszcze wtedy istniał, nie wiemy. W 1929 roku do niemieckiego towarzystwa miłośników drzew należał pomocnik leśniczego z Bölzig o nazwisku Kudssus. [72](https://archive.org/details/DDG_MV_1929)
 
-W 1939 roku gmina miała 704 mieszkańców. [3](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) O latach wojny we wsi nic nie znaleźliśmy.
+W 1939 roku gmina miała 704 mieszkańców. [3](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+### Cieśla z Volkssturmu
+
+Z lat wojny mamy jeden ślad. Pod koniec wojny Niemcy wcielali cywilów do oddziałów nazywanych Volkssturmem. W spisie zaginionych z takich oddziałów powiatu człuchowskiego jest cieśla Paul Hinz, rocznik 1897. Przy nazwisku stoi Bölzig. Gdzie i kiedy widziano go ostatni raz, spis nie podaje. [66](https://archive.org/details/vc-vermiss)
 
 ## 1945–1989 · Tartak z dala od wsi
 
@@ -158,7 +192,7 @@ Ludzie też odchodzili. Do tartaku nie było dojazdu ani autobusem, ani pociągi
 
 ### Kto uratuje kolej?
 
-Dawniej w Bielsku ładowano drewnem pięć albo sześć wagonów dziennie. W 1995 roku kolej postanowiła rozebrać tory od Słosinka do [Przechlewa](https://adamzorib.github.io/przechlewo/). Dyrektor tartaku Tadeusz Lisowski proponował, że sam da nowe podkłady. Kolej się nie zgodziła. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) W 2002 roku dzielnicowy mówił, że tartak to jedyny większy zakład w całym jego rejonie, czyli w pięciu sołectwach. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
+Dawniej w Bielsku ładowano drewnem pięć albo sześć wagonów dziennie. W 1995 roku kolej postanowiła rozebrać tory od Słosinka do Przechlewa. Dyrektor tartaku Tadeusz Lisowski proponował, że sam da nowe podkłady. Kolej się nie zgodziła. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) W 2002 roku dzielnicowy mówił, że tartak to jedyny większy zakład w całym jego rejonie, czyli w pięciu sołectwach. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
 ### Dwadzieścia lat
 
@@ -194,9 +228,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1748** — Spis: „Folwark Bielski” i ośmiu mieszkańców. [7](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
+**1765** — Bölzig i Bryl pierwszy raz w królewskim spisie. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99)
+
 **1789** — Nowa osada królewska, trzynaście dymów. [9](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=161)
 
 **1858** — Sędzia zaczyna przyjeżdżać do wsi w wyznaczone dni. [12](https://www.digitale-sammlungen.de/de/view/bsb10509828?page=488)
+
+**18 VIII 1870** — Friedrich Leopold Hinz ranny pod Saint-Privat. [65](https://www.digitale-sammlungen.de/de/view/bsb11532859?page=578)
 
 **1873** — Spór o wybór Johanna Dietza. [16](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286)
 
@@ -208,11 +246,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1889** — Oszust pokazuje pismo o posadzie w Bölzig. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836)
 
+**I 1892** — Dwa konie zamarzają w bagnie. [64](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72230861/page/n2)
+
+**1893** — Szosa omija Bölzig. [69](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_188_246258)
+
 **1899** — W Berlinie badają żołądki dwóch wron z Bölzig. [29](https://www.digitale-sammlungen.de/de/view/bsb12058985?page=326)
 
 **V 1900** — Gazety piszą o dwóch parach bliźniąt. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_110_163375)
 
 **27 VIII 1901** — Ogłoszenie o przetargu na budynki przystanku. [33](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1523)
+
+**1 X 1902** — Zapowiedziane otwarcie stacji, na razie dla towarów. [70](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357313/page/n1)
 
 **1902** — Dworzec jest gotowy. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
 
@@ -279,6 +323,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Trabandt** — przewodniczący wyborów
 
+**Friedrich Leopold Hinz** — żołnierz ranny w 1870 roku
+
 **Carl Wilhelm Brüske** — gospodarz
 
 **Karl Orthmann i Paul Rendschmidt** — nauczyciele, około 1887 roku
@@ -286,6 +332,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Johannes Müller** — oszust, udawał nauczyciela
 
 **Becker** — gospodarz; drugi Becker był tartacznikiem
+
+**Paul Hinz** — cieśla z Volkssturmu, zaginiony
 
 **Guterberg i Bruno Knopp** — dawni właściciele tartaków
 
@@ -587,6 +635,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 63. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+64. [Thorner Ostdeutsche Zeitung, nr 23, 28 I 1892](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72230861/page/n2) · DE  
+   Schlochau, 26 stycznia: gospodarz z Bölzig pił i grał w karty, a jego dwa konie zamarzły w bagnie. — Odczyt ze skanu · XII 2026
+
+65. [Historia 3. Pułku Gwardii Pieszej (3. Garde-Regiment zu Fuß) 1860–1890, załączniki, s. 110*](https://www.digitale-sammlungen.de/de/view/bsb11532859?page=578) · DE  
+   Ranni pod St. Privat 18 VIII 1870, 12. kompania, nr 768: Friedrich Leopold Hinz, Bölzig, Kreis Schlochau. — Odczyt ze skanu · XII 2026
+
+66. [Spis zaginionych żołnierzy Volkssturmu, tom VC](https://archive.org/details/vc-vermiss) · DE  
+   Tablica VC 20, Volkssturm powiatu człuchowskiego: Paul Hinz, cieśla, ur. 1897, Bölzig; miejsce i czas zaginięcia bez danych. — Tekst rozpoznany maszynowo · XII 2026
+
+67. [Altpreußische Zeitung (Elbląg), nr 305, 31 XII 1889](https://archive.org/details/dlibra.bibliotekaelblaska.pl.305.8452559) · DE  
+   Bölzig, 26 grudnia: wypadek przy młocarni w leśniczówce Kaltfließ. — Tekst rozpoznany maszynowo · XII 2026
+
+68. [Der Gesellige (Grudziądz), nr 2, 3 I 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_002_245413) · DE  
+   Z powiatu człuchowskiego, 30 grudnia: robotnik H. z Bölzig zginął pod wozem z drewnem. — Tekst rozpoznany maszynowo · XII 2026
+
+69. [Der Gesellige (Grudziądz), nr 188, 12 VIII 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_188_246258) · DE  
+   Z powiatu człuchowskiego, 10 sierpnia: Przechlewo chce szosy przez Georgenbrücke i Bölzig, powiat odmawia, petycja z podpisami. — Tekst rozpoznany maszynowo · XII 2026
+
+70. [Thorner Ostdeutsche Zeitung, nr 229, 30 IX 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357313/page/n1) · DE  
+   Neue Bahnlinien: 1 października otwarcie odcinka Reinfeld–Neubraa ze stacjami Flötenstein, Bölzig i Neubraa, na razie tylko dla towarów w całych wagonach. — Odczyt ze skanu · XII 2026
+
+71. [E. Bahr, Die Verwaltungsgebiete Königlich-Preußens 1454–1772, Zeitschrift des Westpreußischen Geschichtsvereins 74, 1938](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99) · DE  
+   S. 100: Brill koło Bölzig i Bölzig wśród miejscowości wymienionych po raz pierwszy w lustracji z 1765 roku. — Odczyt ze skanu · XII 2026
+
+72. [Niemieckie Towarzystwo Dendrologiczne, spis członków, 1929](https://archive.org/details/DDG_MV_1929) · DE  
+   Kudssus, pomocnik leśniczego w lasach państwowych, Bölzig, Kr. Schlochau. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
