@@ -262,9 +262,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1873** — Spór o wybór Johanna Dietza. [16](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286)
 
-**III 1886** — Fałszywa wiadomość o pięciorgu zamarzniętych dzieciach. [19](https://www.digitale-sammlungen.de/de/view/bsb11483475?page=89)
-
 **1879** — Tyfus plamisty: ponad 50 chorych, 20 zmarłych. [75](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43)
+
+**III 1886** — Fałszywa wiadomość o pięciorgu zamarzniętych dzieciach. [19](https://www.digitale-sammlungen.de/de/view/bsb11483475?page=89)
 
 **1886** — Państwo wykupuje prawa gospodarzy w lesie. [22](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=499)
 
