@@ -124,6 +124,8 @@ Głodne zwierzęta ruszyły w drogę same i weszły w bagno. Gospodarz znalaz
 
 W 1893 roku zaczęto przygotowania do budowy szosy z Pakotulska przez Koczałę do Białego Boru. Mieszkańcy [Przechlewa](https://adamzorib.github.io/przechlewo/) chcieli, żeby poszła przez Bölzig. Łatwiej byłoby wtedy wozić drewno z państwowego lasu. Sejmik powiatowy odmówił, bo wyszłoby dużo drożej. Przechlewo wysłało więc petycję „z wieloma podpisami”. [69](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_188_246258) Odpowiedzi nie znaleźliśmy.
 
+Dwa lata później przynajmniej most miał być nowy. W listopadzie 1895 roku szukano kogoś, kto zbuduje drewniany most przez Brdę na drodze z Przechlewa do Bölzig. Koszt wyceniono na 2500 marek. Na oferty czekano do 30 listopada, do dziesiątej rano. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_270_257594/page/n5)
+
 ### Wrony numer 697 i 698
 
 Pod koniec XIX wieku uczeni w Berlinie sprawdzali, co jedzą wrony. W trzy lata zajrzeli do żołądków ponad trzech tysięcy ptaków. Dwa z nich, o numerach 697 i 698, przysłano z wybudowań Bölzig, czyli z zagród poza wsią. [29](https://www.digitale-sammlungen.de/de/view/bsb12058985?page=326)
@@ -275,6 +277,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1892** — Dwa konie zamarzają w bagnie. [64](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72230861/page/n2)
 
 **1893** — Szosa omija Bölzig. [69](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_188_246258)
+
+**30 XI 1895** — Termin ofert na nowy most przez Brdę. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_270_257594/page/n5)
 
 **1899** — W Berlinie badają żołądki dwóch wron z Bölzig. [29](https://www.digitale-sammlungen.de/de/view/bsb12058985?page=326)
 
@@ -700,6 +704,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 76. [Hasło „Tyfus plamisty”, Wikipedia](https://pl.wikipedia.org/wiki/Tyfus_plamisty) · PL  
    Choroba przenoszona przez wszy. — Odczyt · XII 2026
+
+77. [„Der Gesellige”, Grudziądz, nr 270, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_270_257594/page/n5) · DE  
+   Ogłoszenie przetargu na nowy most przez Brdę — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
