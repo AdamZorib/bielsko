@@ -34,6 +34,12 @@ Pruska książka z 1789 roku nazywa „Bölsk” nową osadą królewską. Mia
 
 Mapa z pomiarów z lat 1796–1802. Obok wsi widać „Brill”, a między wsią i Hamrem jezioro bez nazwy. [4](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Bölzig”, czyli szkoła wiejska w Bielsku. [74](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) To najstarszy ślad szkoły we wsi, jaki mamy.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [74](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Sąd przyjeżdża do wsi
 
 Po sprawiedliwość trzeba było jechać do [Białego Boru](https://adamzorib.github.io/bialy-bor/). [10](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17) W 1858 roku sędzia zaczął w wyznaczone dni przyjeżdżać do Bölzig. Urzędowe sprawozdanie podaje powód: miało być łatwiej załatwiać sprawy, „w interesie publiczności”. [12](https://www.digitale-sammlungen.de/de/view/bsb10509828?page=488) Na 1897 rok zaplanowano siedem takich dni. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_272_257835)
@@ -235,6 +241,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1765** — Bölzig i Bryl pierwszy raz w królewskim spisie. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99)
 
 **1789** — Nowa osada królewska, trzynaście dymów. [9](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=161)
+
+**1823** — Szkoła w Bielsku zamawia kronikę wydaną w Królewcu. [74](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 **1858** — Sędzia zaczyna przyjeżdżać do wsi w wyznaczone dni. [12](https://www.digitale-sammlungen.de/de/view/bsb10509828?page=488)
 
@@ -669,6 +677,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 73. [F. Tita, Die Bublitzer Mundart, Unser Pommerland 20, 1935, z. 3/4](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262/page/n34) · DE  
    S. 125: gwara w Bölzig, Flötenstein, Lanken, Penkuhl i Eickfier; faudä, mauke, wautä. — Odczyt ze skanu · XII 2026
+
+74. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
+   S. XXVIII: „Die Dorfschule zu Bölzig”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
