@@ -98,9 +98,9 @@ Gospodarze z Bölzig mieli stare prawo do wypasu zwierząt w państwowym lesie
 
 Około 1887 roku szkoła w Bölzig miała 165 uczniów. Uczyło ich dwóch ludzi. Karl Orthmann, ewangelik, urodził się w 1822 roku i skończył szkołę dla nauczycieli w 1841. Paul Rendschmidt, katolik, urodził się w 1866 roku i skończył taką szkołę w 1886. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Orthmann uczył we wsi co najmniej od 1867 roku. W 1889 roku był już na emeryturze. [13](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=448) [23](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=218)
 
-### Posada, której nie było
+### Fałszywe pismo
 
-We wrześniu 1889 roku oszust Johannes Müller pokazał teściowi, leśniczemu z [Polnicy](https://adamzorib.github.io/polnica/), pismo urzędu. Miał od 15 września objąć jedyną posadę dla nauczyciela katolika w Bölzig. Pismo sfałszował. Posady nie było. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836) Całą historię opowiada kronika Polnicy.
+We wrześniu 1889 roku oszust Johannes Müller pokazał teściowi, leśniczemu z [Polnicy](https://adamzorib.github.io/polnica/), pismo urzędu. Miał od 15 września objąć jedyną posadę dla nauczyciela katolika w Bölzig. Pismo sfałszował. Nikt mu tej posady nie dał. Potem uciekł do Ameryki, wrócił i sam zgłosił się do prokuratora. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836) Całą historię opowiada kronika Polnicy.
 
 Prawdziwi nauczyciele uczyli w jednej szkole dzieci obu wyznań. [59](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=26) W 1890 roku we wsi mieszkało 576 osób: 302 ewangelików, 256 katolików i osiemnastu Żydów. [27](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
