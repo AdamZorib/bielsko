@@ -116,6 +116,8 @@ W poniedziałek 3 lutego 1879 roku, o dziesiątej rano, w gospodzie Oppla mi
 
 Po polsku: sprzedaż drewna. Licytacja w gospodzie Oppla w Bielsku. Gazeta z 15 stycznia 1879 roku. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HN5FKYJ4YJC5CFSVC4IZGA3PWNGQU2O?issuepage=12)
 
+Drewno licytowano u Oppla także w innych latach. Na 5 lutego 1875 roku zapowiedziano około 3000 pni. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4XHO2QYPZ67VCUTXJ2AZB6HZU47B2ACB?issuepage=14) W styczniu 1882 roku wyznaczono dwa terminy. Dziewiątego miało pójść około 2000 pni, a trzydziestego około 3000. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/43K4PKADUYT7HYUWFNJJGX4VEQ3UK7GZ?issuepage=7) [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HERPZEM2Y23UF6LTSTIUUMWDCQBOZDZ2?issuepage=14)
+
 ### Dzieci, które nie zamarzły
 
 W marcu 1886 roku gazety od Prus po Bawarię podały straszną wiadomość. W Bölzig pięcioro dzieci zamarzło w drodze do szkoły. Pierwsza miała to napisać gazeta z Grudziądza. [19](https://www.digitale-sammlungen.de/de/view/bsb11483475?page=89) Pismo dla nauczycieli dopisało od siebie łzy, zimno i szczękanie zębami. [20](https://www.digitale-sammlungen.de/de/view/bsb11519451?page=117)
@@ -403,6 +405,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1873** — Spór o wybór Johanna Dietza. [16](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286)
 
 **30 VII 1873** — Burza z gradem niszczy pola. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y5K6KXI4LSROHQQ47F2P4ZHXVMG5O4CN?issuepage=3)
+
+**5 II 1875** — Zapowiedziana licytacja około 3000 pni u Oppla. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4XHO2QYPZ67VCUTXJ2AZB6HZU47B2ACB?issuepage=14)
 
 **3 II 1879** — Zapowiedziana licytacja sosen w gospodzie Oppla. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HN5FKYJ4YJC5CFSVC4IZGA3PWNGQU2O?issuepage=12)
 
@@ -931,7 +935,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 3: wiadomość z Człuchowa z 13 marca: „Gesellige” prostuje — Odczyt ze skanu · XII 2026
 
 94. [Berliner Abendpost, 7 XI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WU6F3MH5KIHBZBDQSPKQKFFTQWSHVKC5?issuepage=4) · DE  
-   S. 4: ogłoszenie tartaku L. Gützkow — Tekst rozpoznany maszynowo · XII 2026
+   S. 4: ogłoszenie tartaku L. Gützkow — Odczyt ze skanu · XII 2026
 
 95. [Aufwärts, 19 VIII 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OTDSTJZVP5SCYR7GROMO7HXHJLWU4O3A?issuepage=1) · DE  
    S. 1: ceny mięsa w Bölzig i innych wsiach w połowie lipca — Tekst rozpoznany maszynowo · XII 2026
@@ -952,10 +956,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 1: przebieg linii zamykającej celny pas graniczny — Odczyt ze skanu · XII 2026
 
 101. [Deutscher Reichsanzeiger, 16 II 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17) · DE  
-   S. 17: filia tartaku Brunona Knopa w Człuchowie — Tekst rozpoznany maszynowo · XII 2026
+   S. 17: filia tartaku Brunona Knopa w Człuchowie — Odczyt ze skanu · XII 2026
 
 102. [Deutscher Reichsanzeiger, 8 VI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YE7SZIHRDOP7ZDM3AKFTWAMALVZ6SKMK?issuepage=26) · DE  
-   S. 26: firma Ludwiga Gützkowa przechodzi na Ericha — Tekst rozpoznany maszynowo · XII 2026
+   S. 26: firma Ludwiga Gützkowa przechodzi na Ericha — Odczyt ze skanu · XII 2026
 
 103. [Staatsbürger-Zeitung, 22 X 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TVU5JHRNH2DENFNA7GMZS4ES6AC2EBQL?issuepage=2) · DE  
    S. 2: list o wódce przed wyborami. Gazeta antysemitów. — Odczyt ze skanu · XII 2026
@@ -997,10 +1001,19 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    spis miejscowości, które przeszły do innych sądów — Odczyt ze skanu · XII 2026
 
 116. [Justiz-Ministerialblatt, 3 I 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=3) · DE  
-   miejsca, do których przyjeżdża sędzia — Tekst rozpoznany maszynowo · XII 2026
+   miejsca, do których przyjeżdża sędzia — Odczyt ze skanu · XII 2026
 
 117. [„Die Presse”, Toruń, nr 150, 30 VI 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_150_164337/page/n1) · DE  
    Wynik drugiej tury w okręgu Człuchów-Złotów — Odczyt ze skanu · XII 2026
+
+118. [Deutscher Reichsanzeiger, 14 I 1875](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4XHO2QYPZ67VCUTXJ2AZB6HZU47B2ACB?issuepage=14) · DE  
+   S. 14: licytacja drewna 5 lutego 1875 roku. — Odczyt ze skanu · XII 2026
+
+119. [Deutscher Reichsanzeiger, 30 XII 1881](https://www.deutsche-digitale-bibliothek.de/newspaper/item/43K4PKADUYT7HYUWFNJJGX4VEQ3UK7GZ?issuepage=7) · DE  
+   S. 7: licytacja drewna 9 stycznia 1882 roku. — Odczyt ze skanu · XII 2026
+
+120. [Deutscher Reichsanzeiger, 20 I 1882](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HERPZEM2Y23UF6LTSTIUUMWDCQBOZDZ2?issuepage=14) · DE  
+   S. 14: licytacja drewna 30 stycznia 1882 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
