@@ -200,7 +200,7 @@ Historię wydrukowały gazety od Torunia po Bawarię. [31](https://archive.org/d
 
 ### Stacja w lesie
 
-W sierpniu 1901 roku kolej szukała firm, które postawią budynki na przystankach w Nowej Brdzie, Bölzig i Koczale. [33](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1523) Otwarcie stacji w Koczale, Bölzig i Nowej Brdzie zapowiedziano na 1 października 1902 roku. Na początku miały przyjmować tylko towar, i to całymi wagonami. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357313/page/n1) Podróżni mieli wsiadać od 1 listopada. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) Potem przyszły szosa, poczta i w 1912 roku pierwszy telefon. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) Stacja stanęła z dala od wsi, pod lasem. Przy niej wyrosły tartaki. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3476)
+W sierpniu 1901 roku kolej szukała firm, które postawią budynki na przystankach w Nowej Brdzie, Bölzig i Koczale. [33](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1523) Otwarcie stacji w Koczale, Bölzig i Nowej Brdzie zapowiedziano na 1 października 1902 roku. Na początku miały przyjmować tylko towar, i to całymi wagonami. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357313/page/n1) Od 1 listopada mogli tu wsiadać podróżni. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) Potem przyszły szosa, poczta i w 1912 roku pierwszy telefon. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) Stacja stanęła z dala od wsi, pod lasem. Przy niej wyrosły tartaki. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3476)
 
 ![Budynki na trzech przystankach](assets/przetarg1901.webp)
 
@@ -292,7 +292,9 @@ Na liście zakładów, które w styczniu 1947 roku przejmowało państwo, są 
 
 Numery 1067 i 1068 na liście zakładów do przejęcia, ze stycznia 1947 roku. [44](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61)
 
-Właścicieli tartaków znamy też ze starszych niemieckich gazet. W 1920 roku tartak parowy miał w Bölzig L. Gützkow. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WU6F3MH5KIHBZBDQSPKQKFFTQWSHVKC5?issuepage=4) W czerwcu 1938 roku firma Ludwiga Gützkowa przeszła na Ericha. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YE7SZIHRDOP7ZDM3AKFTWAMALVZ6SKMK?issuepage=26) Bruno Knop na początku tego samego roku otworzył filię w Człuchowie. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17) „Guterberg” z powojennej listy to może przekręcony Gützkow, ale to tylko domysł.
+Właścicieli tartaków znamy też ze starszych niemieckich gazet. W listopadzie 1905 roku sąd w Człuchowie wpisał do swojej księgi tartak parowy Ludwiga Gützkowa z Bölzig. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R724GY5XFAG4GBZQHOIPQ4XLNCM7RTCW?issuepage=31) Miał go jeszcze w 1920 roku. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WU6F3MH5KIHBZBDQSPKQKFFTQWSHVKC5?issuepage=4) W czerwcu 1938 roku firma Ludwiga Gützkowa przeszła na Ericha. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YE7SZIHRDOP7ZDM3AKFTWAMALVZ6SKMK?issuepage=26) Bruno Knop na początku tego samego roku otworzył filię w Człuchowie. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17) „Guterberg” z powojennej listy to może przekręcony Gützkow, ale to tylko domysł.
+
+W Bielsku była też firma młynarska. Od 1 stycznia 1905 roku prowadzili ją razem Willy Wenzel i Wilhelm Müller. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJVEBTHF4I3H3C52DGV2FWSI2S5EMTZZ?issuepage=44) Firma „Wenzel i Müller” zniknęła z księgi w październiku 1930 roku. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZGIKSDCSIGPXA6N2SSUYPIS2TMDXVD5Z?issuepage=14)
 
 ### Telewizor dla gospodyń
 
@@ -438,7 +440,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 X 1902** — Zapowiedziane otwarcie stacji, na razie dla towarów. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357313/page/n1)
 
-**1 XI 1902** — Zapowiedziany początek ruchu osobowego. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
+**1 XI 1902** — Zaczyna się ruch pasażerów. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4)
 
 **1902** — Dworzec jest gotowy. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
 
@@ -1019,6 +1021,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 121. [Deutscher Reichsanzeiger, 28 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) · DE  
    S. 28: zapowiedź. Od 1 listopada nowe stacje Sąpolno, Przechlewo i Nowa Wieś, a na dawniejszych także ruch osobowy. — Odczyt ze skanu · XII 2026
+
+122. [Deutscher Reichsanzeiger, 21 XI 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R724GY5XFAG4GBZQHOIPQ4XLNCM7RTCW?issuepage=31) · DE  
+   S. 31: wpis tartaku parowego Ludwiga Gützkowa z 7 listopada. — Odczyt ze skanu · XII 2026
+
+123. [Deutscher Reichsanzeiger, 10 IV 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJVEBTHF4I3H3C52DGV2FWSI2S5EMTZZ?issuepage=44) · DE  
+   S. 44: wpis firmy młynarzy Wenzla i Müllera, działa od 1 stycznia. — Odczyt ze skanu · XII 2026
+
+124. [Deutscher Reichsanzeiger, 13 X 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZGIKSDCSIGPXA6N2SSUYPIS2TMDXVD5Z?issuepage=14) · DE  
+   S. 14: firma Wenzel i Müller wygasła, wpis z 2 października. — Odczyt ze skanu · XII 2026
+
+125. [„Norddeutsche Allgemeine Zeitung”, 2 XI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) · DE  
+   S. 4: 1 listopada otwarto dla całego ruchu ostatni odcinek linii Człuchów–Słosinko, ze stacjami Sąpolno, Przechlewo i Nowa Wieś, oraz oba odcinki, które dotąd woziły tylko towar — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
