@@ -98,6 +98,12 @@ Gospodarze z Bölzig mieli stare prawo do wypasu zwierząt w państwowym lesie
 
 Około 1887 roku szkoła w Bölzig miała 165 uczniów. Uczyło ich dwóch ludzi. Karl Orthmann, ewangelik, urodził się w 1822 roku i skończył szkołę dla nauczycieli w 1841. Paul Rendschmidt, katolik, urodził się w 1866 roku i skończył taką szkołę w 1886. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Orthmann uczył we wsi co najmniej od 1867 roku. W 1889 roku był już na emeryturze. [13](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=448) [23](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=218)
 
+### Zanim powiedzą „tak”
+
+18 października 1887 roku do sądu w [Człuchowie](https://adamzorib.github.io/czluchow/) przyszła Henriette Jacks z Bölzig. Był z nią ojciec, handlarz Isack Jacks. Przyszedł też jej narzeczony, handlarz Aron Rosenberg z [Olszanowa](https://adamzorib.github.io/olszanowo/). [78](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=640)
+
+Przed ślubem podpisali umowę. Henriette i Aron nie będą mieli wspólnego majątku. To, co ona ma, zostaje jej. Tak samo wszystko, co jeszcze dostanie w spadku albo w prezencie. Po ślubie zamierzali zamieszkać w Bölzig. [78](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=640) Najpewniej byli Żydami. Trzy lata później spis podał we wsi osiemnastu Żydów. [27](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
 ### Fałszywe pismo
 
 We wrześniu 1889 roku oszust Johannes Müller pokazał teściowi, leśniczemu z [Polnicy](https://adamzorib.github.io/polnica/), pismo urzędu. Miał od 15 września objąć jedyną posadę dla nauczyciela katolika w Bölzig. Pismo sfałszował. Nikt mu tej posady nie dał. Potem uciekł do Ameryki, wrócił i sam zgłosił się do prokuratora. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836) Całą historię opowiada kronika Polnicy.
@@ -271,6 +277,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1886** — Państwo wykupuje prawa gospodarzy w lesie. [22](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=499)
 
 **około 1887** — Szkoła: 165 uczniów, Karl Orthmann i Paul Rendschmidt. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
+
+**18 X 1887** — Henriette Jacks i Aron Rosenberg podpisują umowę przed ślubem. [78](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=640)
 
 **IX 1889** — Oszust pokazuje pismo o posadzie w Bölzig. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836)
 
@@ -707,6 +715,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 77. [„Der Gesellige”, Grudziądz, nr 270, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_270_257594/page/n5) · DE  
    Ogłoszenie przetargu na nowy most przez Brdę — Odczyt ze skanu · XII 2026
+
+78. [Amtsblatt für den Regierungsbezirk Marienwerder, 1887](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=640) · DE  
+   Ogłoszenie nr 126 z Człuchowa, 18 października: umowa przed ślubem Henriette Jacks i Arona Rosenberga — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
