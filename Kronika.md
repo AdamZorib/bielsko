@@ -296,6 +296,12 @@ Ludzie też odchodzili. Do tartaku nie było dojazdu ani autobusem, ani pociągi
 
 Dawniej w Bielsku ładowano drewnem pięć albo sześć wagonów dziennie. W 1995 roku kolej postanowiła rozebrać tory od Słosinka do Przechlewa. Dyrektor tartaku Tadeusz Lisowski proponował, że sam da nowe podkłady. Kolej się nie zgodziła. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) W 2002 roku dzielnicowy mówił, że tartak to jedyny większy zakład w całym jego rejonie, czyli w pięciu sołectwach. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
+### Prąd z gnojowicy
+
+W lipcu 2001 roku gazeta zapowiadała, że między Koczałą a Bielskiem powstanie zakład, który z gnojowicy zrobi gaz, a z gazu prąd i ciepło. Miał być pierwszy w kraju i kosztować 13 milionów złotych. Gmina chciała go budować razem z firmą Poldanor, która hoduje świnie. Kilka miesięcy wcześniej mieszkańcy pobliskich wsi i samorządowcy z sąsiednich gmin protestowali przeciw zapachowi gnojowicy na polach. Firma obiecywała, że po przeróbce zapach nie będzie tak uciążliwy. Wątpliwości było dużo, ale radni zgodzili się jednogłośnie. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70760)
+
+W maju 2006 roku gazeta napisała: „Jak bańka mydlana pękły marzenia koczalan o budowie biogazowni”. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81584) Pierwszą w Polsce taką wytwórnię otwarto w 2005 roku gdzie indziej, w [Pawłówku](https://adamzorib.github.io/pawlowko/#biogaz). W Koczale duńska firma otworzyła swoją w 2009 roku. Pisze o niej [kronika Koczały](https://adamzorib.github.io/koczala/#dunczyk).
+
 ### Najpierw jagody
 
 Pod koniec lata 2005 roku otwarto w Bielsku czytelnię komputerową „Wiedza”, punkt biblioteki z Koczały. Miała trzy komputery, książki, gazety i gry planszowe. Internetu jeszcze nie było. Codziennie przychodziło około trzydziestu osób. Pracownica mówiła, że wcześniej nie było miejsca spotkań i dzieci bawiły się na ulicy. Tartak zapłacił za gry i materiały biurowe, a rada sołecka za drukarkę. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81959)
@@ -312,6 +318,12 @@ Kłopoty miał dorosłe. Kanalizację planowano od kilkunastu lat. [55](https://
 
 W lipcu 2007 roku gazeta opisała festyn na boisku w Bielsku. Żonaci grali w piłkę z kawalerami i wygrali 5:1. Mali strażacy z Koczały rozwijali węże. Najstarszym i najbardziej zasłużonym mieszkańcom nadano tytuły honorowych obywateli Bielska. Główną wygraną na loterii była kura na rosół. Loteria przyniosła ponad 400 złotych. [88](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82254)
 
+### Jak się robi gazetę
+
+W sierpniu 2007 roku uczniowie z Bielska pojechali do redakcji w Człuchowie. Przywiózł ich kierowca z tartaku. Pytali, jakie są plusy i minusy pracy dziennikarza i jak powstaje gazeta. Chcieli zrobić własną, a do niej stronę w Internecie. W zajęciach brało udział szesnaścioro dzieci. Miały wybrać nazwę gazetki i przeprowadzić wywiady z mieszkańcami. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82257)
+
+Wieś dostała na to 2450 złotych w konkursie „Pożyteczne wakacje”. Zgłoszono 750 pomysłów, wygrało 181. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82057) „Nikt w to nie wierzył, nawet ja”, mówiła prowadząca czytelnię, która napisała wniosek. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82257) Czy gazetka się ukazała, nie wiemy.
+
 ### Najpierw remiza, potem świetlica
 
 Do początku XXI wieku Bielsko nie miało własnego kościoła. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) Mszę odprawiano w remizie, później w świetlicy. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) Budowę kościoła zaczęto jesienią 2003 roku. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) Pomagał tartak. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) We wrześniu 2007 roku kościół pobłogosławił biskup. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82263) Patronem został święty Florian, opiekun strażaków. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82608)
@@ -321,6 +333,16 @@ Opis parafii z 2010 roku podaje inne lata budowy, 1995–1998. [58](https://bi
 ### Czarny koń
 
 Jesienią 2007 roku w Koczale strażacy z całego powiatu ścigali się w zawodach. Wygrali ochotnicy z Bielska, ze straży przy tartaku. „To prawdziwy czarny koń tych zawodów”, powiedział zastępca komendanta. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82264) W maju 2010 roku dostali sztandar na sześćdziesięciolecie swojej straży. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82626)
+
+### Ulewa i święty Florian
+
+1 maja 2008 roku w Koczale rywalizowały drużyny sołectw i zakładów pracy. Zawody skończono wcześniej, bo lało. Wygrało Bielsko. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82507) Rok wcześniej też było pierwsze. Za tamtą wygraną gmina obiecała wsi dwieście metrów kwadratowych chodnika, dwa razy więcej niż [Pietrzykowu](https://adamzorib.github.io/pietrzykowo/) i [Łękini](https://adamzorib.github.io/lekinia/). [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056)
+
+4 maja 2008 roku w Bielsku odsłonięto i poświęcono figurę świętego Floriana. W czasie mszy wystawiono jego relikwie. Potem wszyscy poszli do świetlicy na zabawę. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82507)
+
+### Kilka osób w tartaku
+
+Pod koniec 2008 roku firma Poltarex wręczyła wypowiedzenia 72 osobom z trzech tartaków: w Bielsku, [Nowej Wsi](https://adamzorib.github.io/nowa-wies/) i [Polnicy](https://adamzorib.github.io/polnica/). [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82341) 6 stycznia 2009 roku złożyła w sądzie wniosek o upadłość. Kryzys dotknął wtedy też inne firmy w powiecie. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324) W lutym w tartaku w Bielsku pracowało już tylko kilka osób. Gazeta usłyszała nieoficjalnie, że firma zmieni nazwę i znów będzie przyjmować ludzi. Prezesa nie udało się o to zapytać. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82341) W czerwcu 2010 roku sołtys mówił o dużym ruchu ciężarówek i tłumaczył go bliskością tartaku. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631) Najpewniej więc tartak znowu pracował.
 
 ### Najdroższy kawałek ciasta
 
@@ -424,6 +446,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1995** — Decyzja o rozebraniu torów. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
 
+**VII 2001** — Gazeta zapowiada zakład biogazu między Koczałą a Bielskiem. Do 2006 roku nic z tego nie wyszło. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70760) [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81584)
+
 **2003** — Jesienią zaczyna się budowa kościoła. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
 
 **IX 2005** — Gazeta pisze o nowej czytelni komputerowej. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81959)
@@ -432,9 +456,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 2007** — Gazeta opisuje festyn. Żonaci wygrywają z kawalerami 5:1. [88](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82254)
 
+**VIII 2007** — Uczniowie odwiedzają redakcję gazety w Człuchowie. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82257)
+
 **IX 2007** — Biskup błogosławi kościół. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82263)
 
 **Jesień 2007** — Strażacy z Bielska wygrywają zawody powiatowe. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82264)
+
+**4 V 2008** — Poświęcenie figury świętego Floriana. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82507)
+
+**6 I 2009** — Właściciel tartaku składa wniosek o upadłość. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324)
 
 **2009** — Festyn i kawałek ciasta za 550 złotych. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
 
@@ -903,6 +933,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [Staatsbürger-Zeitung, 22 X 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TVU5JHRNH2DENFNA7GMZS4ES6AC2EBQL?issuepage=2) · DE  
    S. 2: list o wódce przed wyborami. Gazeta antysemitów. — Odczyt ze skanu · XII 2026
+
+104. [Dziennik Bałtycki, 30 VII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70760) · PL  
+   S. 10: „Energia z gnojowicy”, plan zakładu między Koczałą a Bielskiem. — Tekst rozpoznany maszynowo · XII 2026
+
+105. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 V 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81584) · PL  
+   S. 5: ocena wójta gminy Koczała. Z planu biogazowni nic nie wyszło. — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 VI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82057) · PL  
+   S. 14: „Bielsko na łamach i w Internecie”. Konkurs „Pożyteczne wakacje 2007”: 750 wniosków, 181 nagród. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 17 VIII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82257) · PL  
+   S. 2: „Pytali, oglądali… i stworzą gazetkę”. Uczniowie z Bielska w redakcji. — Tekst rozpoznany maszynowo · XII 2026
+
+108. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 VI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056) · PL  
+   S. 3: za wygrany turniej sołectw Bielsko ma dostać więcej chodnika. — Tekst rozpoznany maszynowo · XII 2026
+
+109. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 V 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82507) · PL  
+   S. 11: figura świętego Floriana w Bielsku. S. 16: turniej sołectw i zakładów pracy w Koczale. — Tekst rozpoznany maszynowo · XII 2026
+
+110. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 I 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324) · PL  
+   S. 1: wniosek o upadłość firmy Poltarex, 72 osoby bez pracy. — Tekst rozpoznany maszynowo · XII 2026
+
+111. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 II 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82341) · PL  
+   S. 1: ile osób zostało w tartakach w Polnicy, Bielsku i Nowej Wsi. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
