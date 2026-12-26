@@ -40,15 +40,33 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [76](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
+### Sześćset talarów
+
+W lutym 1848 roku sąd w Czarnem ogłosił licytację gospodarstwa w Bielsku. Należało do Johanna Michaela Döra. Nazwisko jest w druku słabo czytelne i mogło brzmieć trochę inaczej. Gospodarstwo wyceniono na 600 talarów. Termin wyznaczono na 15 czerwca, a potem jeszcze raz na 3 października. [112](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n239/mode/1up) [113](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n730/mode/1up) Czy ktoś kupił gospodarstwo, nie wiemy.
+
 ### Liście z królewskiego lasu
 
 W październiku 1849 roku na liście próśb do pruskiego sejmu była prośba sześciu gmin. Były to Bielsko, [Koczała](https://adamzorib.github.io/koczala/), [Łękinia](https://adamzorib.github.io/lekinia/), [Pieniężnica](https://adamzorib.github.io/pienieznica/), [Brzezie](https://adamzorib.github.io/brzezie/) i [Rzeczenica](https://adamzorib.github.io/rzeczenica/). Chciały latem zbierać w królewskim lesie ściółkę, czyli opadłe liście i igły. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7BERFJ4UCX5LLEOBSVHUO3XL2L6WHAES?issuepage=28) Najpewniej potrzebowały jej do obór, zamiast słomy. Co odpowiedział sejm, nie wiemy.
+
+### Bydło na cudzych łąkach
+
+Bielsko miało prawo paść bydło na łąkach [Koczały](https://adamzorib.github.io/koczala/). Jesienią 1851 roku urzędnik z Chojnic prowadził sprawę o spłatę tego prawa. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KSRCOMNW5JJ2S7IA5XFT26ITIINXPEF5?issuepage=4) Ile wieś za nie dostała, nie wiemy.
 
 ### Sąd przyjeżdża do wsi
 
 Po sprawiedliwość trzeba było jechać do Białego Boru. [10](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17) W 1858 roku sędzia zaczął w wyznaczone dni przyjeżdżać do Bölzig. Urzędowe sprawozdanie podaje powód: miało być łatwiej załatwiać sprawy, „w interesie publiczności”. [12](https://www.digitale-sammlungen.de/de/view/bsb10509828?page=488) Na 1897 rok zaplanowano siedem takich dni. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_272_257835)
 
 Kościoła wieś nie miała. Według książki z 1868 roku katolicy należeli do parafii w Koczale, a ewangelicy do [Pakotulska](https://adamzorib.github.io/pakotulsko/). Szkoła była na miejscu. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
+
+### Z Białego Boru do Człuchowa
+
+Według spisu ze stycznia 1862 roku Bielsko odłączono od komisji sądowej w Białym Borze. Odtąd należało do sądu w Człuchowie. Razem z nim przeszły małe osady, między innymi Eisenbrück, dzisiejsza Żołna, Eisenhammer, Pflastermühle i Röske. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=6)
+
+![Nowy sąd dla Bielska](assets/u_sad1862.webp)
+
+Wiersz ze spisu z 1862 roku. Po lewej Bielsko (Bölzig) z małymi osadami, w środku dawny sąd w Białym Borze, po prawej nowy w Człuchowie. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=6)
+
+Sędzia dalej miał przyjeżdżać do wsi. Ten sam zeszyt podaje, że w Bielsku zarządzono dni sądowe. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=3)
 
 ### Numer 768
 
@@ -191,6 +209,8 @@ Kolej szuka firm, które postawią budynki w Nowej Brdzie, Bielsku i Koczale. 
 W 1903 roku wybierano posłów do parlamentu Niemiec. Otto Böckler, antysemita, dostał w Bölzig 50 głosów, a liberał Wagner 16. Tak podała gazeta antysemitów. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TVU5JHRNH2DENFNA7GMZS4ES6AC2EBQL?issuepage=2)
 
 Przegrany kandydat socjaldemokratów zarzucił antysemitom, że pomogła im wódka. Ich gazeta odpowiedziała listem z powiatu. Napisano w nim, że to liberałowie dali do Bölzig dwadzieścia marek na wódkę i piwo. Podpitym wyborcom miano przy wejściu wciskać do ręki kartkę z nazwiskiem Wagnera. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TVU5JHRNH2DENFNA7GMZS4ES6AC2EBQL?issuepage=2) Napisał to przeciwnik, więc nie wiemy, czy tak było.
+
+Böckler wygrał dopiero w drugiej turze, 25 czerwca. W dwóch powiatach dostał razem 13 383 głosy. [117](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_150_164337/page/n1) Więcej o tych wyborach jest w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#wybory1903).
 
 ### Lato 1911 roku
 
@@ -368,9 +388,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1823** — Szkoła w Bielsku zamawia kronikę wydaną w Królewcu. [76](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
+**15 VI 1848** — Termin licytacji gospodarstwa Döra. [112](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n239/mode/1up)
+
 **X 1849** — Sześć gmin prosi sejm o ściółkę z królewskiego lasu. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7BERFJ4UCX5LLEOBSVHUO3XL2L6WHAES?issuepage=28)
 
+**X 1851** — Trwa sprawa o wypas na łąkach Koczały. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KSRCOMNW5JJ2S7IA5XFT26ITIINXPEF5?issuepage=4)
+
 **1858** — Sędzia zaczyna przyjeżdżać do wsi w wyznaczone dni. [12](https://www.digitale-sammlungen.de/de/view/bsb10509828?page=488)
+
+**I 1862** — Spis podaje, że wieś należy do sądu w Człuchowie. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=6)
 
 **18 VIII 1870** — Friedrich Leopold Hinz ranny pod Saint-Privat. [67](https://www.digitale-sammlungen.de/de/view/bsb11532859?page=578)
 
@@ -525,7 +551,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 Szukaj zestawu *Bölzig, Kreis Schlochau*. Starsze źródła piszą też *Bölsk*, *Boelsk* i *Bielsk*. [9](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=161) [4](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/) [27](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) Nie myl wsi z miastem Bielsko-Biała, z Belzig w Brandenburgii ani z jeziorem Bielsko koło Białego Boru.
 
-Urząd stanu cywilnego był w Koczale, po niemiecku Flötenstein. Tam należeli też katolicy. [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [35](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Ewangelicy zmieniali parafie: Pakotulsko, Sąpolno, Przechlewo, w 1900 roku Dźwierzno, na końcu Koczała. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [25](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=38) [32](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=192) [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) Akta sądowe sprzed 1879 roku powstawały w Białym Borze, późniejsze w Człuchowie. [10](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17) [17](https://www.digitale-sammlungen.de/de/view/bsb11383397?page=467)
+Urząd stanu cywilnego był w Koczale, po niemiecku Flötenstein. Tam należeli też katolicy. [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [35](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Ewangelicy zmieniali parafie: Pakotulsko, Sąpolno, Przechlewo, w 1900 roku Dźwierzno, na końcu Koczała. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [25](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=38) [32](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=192) [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) Akta sądowe do około 1861 roku powstawały w Białym Borze, późniejsze w Człuchowie. [10](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17) [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=6) [17](https://www.digitale-sammlungen.de/de/view/bsb11383397?page=467)
 
 Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
 
@@ -957,6 +983,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 111. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 II 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82341) · PL  
    S. 1: ile osób zostało w tartakach w Polnicy, Bielsku i Nowej Wsi. — Tekst rozpoznany maszynowo · XII 2026
+
+112. [Amtsblatt der Regierung zu Marienwerder, 1848](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n239/mode/1up) · DE  
+   licytacja gospodarstwa Johanna Michaela Döra — Tekst rozpoznany maszynowo · XII 2026
+
+113. [Amtsblatt der Regierung zu Marienwerder, 1848](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n730/mode/1up) · DE  
+   nowy termin licytacji tego samego gospodarstwa, ogłoszenie z 16 sierpnia 1848 roku — Tekst rozpoznany maszynowo · XII 2026
+
+114. [Ostpreußische Zeitung, Królewiec, 18 X 1851](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KSRCOMNW5JJ2S7IA5XFT26ITIINXPEF5?issuepage=4) · DE  
+   sprawa o wypas na łąkach Koczały — Odczyt ze skanu · XII 2026
+
+115. [Justiz-Ministerialblatt, 3 I 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=6) · DE  
+   spis miejscowości, które przeszły do innych sądów — Odczyt ze skanu · XII 2026
+
+116. [Justiz-Ministerialblatt, 3 I 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=3) · DE  
+   miejsca, do których przyjeżdża sędzia — Tekst rozpoznany maszynowo · XII 2026
+
+117. [„Die Presse”, Toruń, nr 150, 30 VI 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_150_164337/page/n1) · DE  
+   Wynik drugiej tury w okręgu Człuchów-Złotów — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
