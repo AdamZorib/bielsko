@@ -162,6 +162,14 @@ W lipcu 1911 roku niemiecka gazeta w Pensylwanii podała wiadomość ze stare
 
 Spis z grudnia 1910 roku naliczył w Bölzig 760 osób. Tylu mieszkańców wieś nigdy wcześniej nie miała. [35](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 124 wpisy z miejscem Bölzig w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Belzig. To 95 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 26 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [79](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Gustav Wentzel, Ernst Schulz, Leo Albrecht. Z 1915 roku: Hermann Becker, Hermann Rütz, Felix Oppel, Albert Zimmermann, Karl Gast. Z 1916 roku: Paul Krause, Martin Stolpmann, Leo Kuß, Hubert Harder, Paul Zimmermann, Paul Wruck. Z 1917 roku: Franz Lietz, Franz Völz, Wilhelm Wenzel, Wilhelm Becker, Peter Becker, Hermann Lietz, Wilhelm Gast. Z 1918 roku: Reinhold Voß, August Wehner, Albert Lietz, Heinrich Dahlke, Robert Scharmer. [79](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Franz Fuhlmann trafił na listy cztery razy, zawsze jako ranny: w lutym i w czerwcu 1915, w październiku 1916 i w maju 1918 roku. [79](https://doi.org/10.5281/zenodo.18330751) W 1915 i 1916 roku podano ten sam pułk gwardii, ale na pierwszej liście pułk artylerii. Czy to wciąż ten sam człowiek, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Kwadrans
 
 ### Wpół do dziesiątej rano
@@ -301,6 +309,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1910** — Spis: 760 mieszkańców. [35](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 **VII 1911** — Gazeta podaje, że w pożarze zginęła czternastolatka. [36](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1911-07-13_1)
+
+**1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [79](https://doi.org/10.5281/zenodo.18330751)
 
 **23 IX 1924** — Pożar niszczy 31 zagród. [38](https://www.digitale-sammlungen.de/de/view/bsb00001162?page=982)
 
@@ -718,6 +728,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 78. [Amtsblatt für den Regierungsbezirk Marienwerder, 1887](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=640) · DE  
    Ogłoszenie nr 126 z Człuchowa, 18 października: umowa przed ślubem Henriette Jacks i Arona Rosenberga — Odczyt ze skanu · XII 2026
+
+79. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 124 wpisy z miejscem Bölzig, Kreis Schlochau, 95 różnych nazwisk z imieniem, 26 ze słowem „tot”. Także z przekręconą nazwą, na przykład Belzig. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
