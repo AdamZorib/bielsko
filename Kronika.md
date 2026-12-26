@@ -56,7 +56,7 @@ Bielsko miało prawo paść bydło na łąkach [Koczały](https://adamzorib.gith
 
 Po sprawiedliwość trzeba było jechać do Białego Boru. [10](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17) W 1858 roku sędzia zaczął w wyznaczone dni przyjeżdżać do Bölzig. Urzędowe sprawozdanie podaje powód: miało być łatwiej załatwiać sprawy, „w interesie publiczności”. [12](https://www.digitale-sammlungen.de/de/view/bsb10509828?page=488) Na 1897 rok zaplanowano siedem takich dni. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_272_257835)
 
-Kościoła wieś nie miała. Według książki z 1868 roku katolicy należeli do parafii w Koczale, a ewangelicy do [Pakotulska](https://adamzorib.github.io/pakotulsko/). Szkoła była na miejscu. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
+Kościoła wieś nie miała. Według książki z 1868 roku katolicy należeli do parafii w Koczale, a ewangelicy do [Pakotulska](https://adamzorib.github.io/pakotulsko/). Szkoła była na miejscu. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) W listopadzie 1899 roku ewangelików z Bielska przydzielono do nowej parafii w [Koczale](https://adamzorib.github.io/koczala/). [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18) Jej siedzibę przeniesiono tam z Dźwierzna w maju 1900 roku. [32](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=192)
 
 ### Z Białego Boru do Człuchowa
 
@@ -1060,6 +1060,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 130. [Reichs-Telefonbuch 1942, t. 3 (Drachhausen–Kaprun)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n381/mode/1up) · DE  
    S. 366, centrala Flötenstein: „Gützkow, L., Sägewerk, Bölzig, Bahnhof” i „Breitzke, Hilde, Bölzig-Mühle”. — Odczyt ze skanu · XII 2026
+
+131. [Der Reichsbote, 19 XI 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18) · DE  
+   S. 18, wiadomość z Koczały z 15 listopada: władze uznały samodzielną parafię ewangelicką. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
