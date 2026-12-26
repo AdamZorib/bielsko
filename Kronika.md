@@ -220,6 +220,8 @@ W lipcu 1911 roku niemiecka gazeta w Pensylwanii podała wiadomość ze stare
 
 Spis z grudnia 1910 roku naliczył w Bölzig 760 osób. Tylu mieszkańców wieś nigdy wcześniej nie miała. [35](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
+W kwietniu 1912 roku robotnik leśny Johann Hinz z Bölzig dostał państwowe odznaczenie, brązowe „Allgemeines Ehrenzeichen”. Na tej samej liście byli między innymi kolejarze i dwaj robotnicy rolni. Za co je dostał, gazeta urzędowa nie podała. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E774EFRSH7BCXIWXLDWWDOYDNNOJK5PH?issuepage=1)
+
 ### Krowa i nauczyciel
 
 W sierpniu 1913 roku u zabitej krowy Hermanna Beckera z Bölzig stwierdzono wąglik. To groźna choroba bydła, mogą się nią zarazić także ludzie. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_199_168445/page/n6) Czy to rodzina któregoś z Beckerów z 1911 roku, nie wiemy.
@@ -233,6 +235,12 @@ W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rann
 Na listach z 1914 roku: Gustav Wentzel, Ernst Schulz, Leo Albrecht. Z 1915 roku: Hermann Becker, Hermann Rütz, Felix Oppel, Albert Zimmermann, Karl Gast. Z 1916 roku: Paul Krause, Martin Stolpmann, Leo Kuß, Hubert Harder, Paul Zimmermann, Paul Wruck. Z 1917 roku: Franz Lietz, Franz Völz, Wilhelm Wenzel, Wilhelm Becker, Peter Becker, Hermann Lietz, Wilhelm Gast. Z 1918 roku: Reinhold Voß, August Wehner, Albert Lietz, Heinrich Dahlke, Robert Scharmer. [81](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Franz Fuhlmann trafił na listy cztery razy, zawsze jako ranny: w lutym i w czerwcu 1915, w październiku 1916 i w maju 1918 roku. [81](https://doi.org/10.5281/zenodo.18330751) W 1915 i 1916 roku podano ten sam pułk gwardii, ale na pierwszej liście pułk artylerii. Czy to wciąż ten sam człowiek, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
+### Para kur dla sędziego
+
+W czasie wojny państwo zajmowało zboże i gospodarze nie mogli nim swobodnie rozporządzać. W sierpniu i wrześniu 1916 roku rolnik z Bölzig i jego żona ukryli część zajętych zapasów. Sprawa trafiła do sądu w Człuchowie. Mąż chciał, żeby sędzia był łagodny. Zabrał więc do miasta parę kur i oddał je jego gospodyni. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K5FJQONFLJHAE5KN5DOW7C53E2FOKII6?issuepage=6)
+
+Sąd skazał go na miesiąc więzienia za przekupstwo i na trzy miesiące za zboże. Żona miała zapłacić 100 marek grzywny. Opisała to w grudniu gazeta z Berlina. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K5FJQONFLJHAE5KN5DOW7C53E2FOKII6?issuepage=6)
 
 ## 1918–1945 · Kwadrans
 
@@ -442,17 +450,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XI 1902** — Zaczyna się ruch pasażerów. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4)
 
-**1902** — Dworzec jest gotowy. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
-
 **1903** — Antysemita Böckler dostaje 50 głosów, liberał Wagner 16. Tak podała gazeta antysemitów. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TVU5JHRNH2DENFNA7GMZS4ES6AC2EBQL?issuepage=2)
 
 **1 XII 1910** — Spis: 760 mieszkańców. [35](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 **VII 1911** — Gazeta podaje, że w pożarze zginęła czternastolatka. [36](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1911-07-13_1)
 
+**22 IV 1912** — Gazeta urzędowa: odznaczenie dla robotnika leśnego Johanna Hinza. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E774EFRSH7BCXIWXLDWWDOYDNNOJK5PH?issuepage=1)
+
 **VIII 1913** — Wąglik u krowy Hermanna Beckera. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_199_168445/page/n6)
 
 **1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [81](https://doi.org/10.5281/zenodo.18330751)
+
+**XII 1916** — Wyrok za ukryte zboże i parę kur dla sędziego. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K5FJQONFLJHAE5KN5DOW7C53E2FOKII6?issuepage=6)
 
 **VII 1921** — Spis cen: funt wołowiny za 12 marek. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OTDSTJZVP5SCYR7GROMO7HXHJLWU4O3A?issuepage=1)
 
@@ -1033,6 +1043,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [„Norddeutsche Allgemeine Zeitung”, 2 XI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) · DE  
    S. 4: 1 listopada otwarto dla całego ruchu ostatni odcinek linii Człuchów–Słosinko, ze stacjami Sąpolno, Przechlewo i Nowa Wieś, oraz oba odcinki, które dotąd woziły tylko towar — Odczyt ze skanu · XII 2026
+
+126. [Deutscher Reichsanzeiger, 22 IV 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E774EFRSH7BCXIWXLDWWDOYDNNOJK5PH?issuepage=1) · DE  
+   S. 1, lista odznaczonych: robotnik leśny Johann Hinz z Bölzig. — Odczyt ze skanu · XII 2026
+
+127. [Berliner Morgen-Zeitung, 17 XII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K5FJQONFLJHAE5KN5DOW7C53E2FOKII6?issuepage=6) · DE  
+   S. 6: „Versuchte Bestechung eines Schöffenrichters”, wyrok sądu w Człuchowie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
