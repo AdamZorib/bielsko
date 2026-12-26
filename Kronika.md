@@ -200,7 +200,7 @@ Historię wydrukowały gazety od Torunia po Bawarię. [31](https://archive.org/d
 
 ### Stacja w lesie
 
-W sierpniu 1901 roku kolej szukała firm, które postawią budynki na przystankach w Nowej Brdzie, Bölzig i Koczale. [33](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1523) Otwarcie stacji w Koczale, Bölzig i Nowej Brdzie zapowiedziano na 1 października 1902 roku. Na początku miały przyjmować tylko towar, i to całymi wagonami. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357313/page/n1) Potem przyszły szosa, poczta i w 1912 roku pierwszy telefon. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) Stacja stanęła z dala od wsi, pod lasem. Przy niej wyrosły tartaki. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3476)
+W sierpniu 1901 roku kolej szukała firm, które postawią budynki na przystankach w Nowej Brdzie, Bölzig i Koczale. [33](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1523) Otwarcie stacji w Koczale, Bölzig i Nowej Brdzie zapowiedziano na 1 października 1902 roku. Na początku miały przyjmować tylko towar, i to całymi wagonami. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357313/page/n1) Podróżni mieli wsiadać od 1 listopada. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) Potem przyszły szosa, poczta i w 1912 roku pierwszy telefon. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) Stacja stanęła z dala od wsi, pod lasem. Przy niej wyrosły tartaki. [5](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3476)
 
 ![Budynki na trzech przystankach](assets/przetarg1901.webp)
 
@@ -437,6 +437,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **27 VIII 1901** — Ogłoszenie o przetargu na budynki przystanku. [33](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1523)
 
 **1 X 1902** — Zapowiedziane otwarcie stacji, na razie dla towarów. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357313/page/n1)
+
+**1 XI 1902** — Zapowiedziany początek ruchu osobowego. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
 
 **1902** — Dworzec jest gotowy. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
 
@@ -1014,6 +1016,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Deutscher Reichsanzeiger, 20 I 1882](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HERPZEM2Y23UF6LTSTIUUMWDCQBOZDZ2?issuepage=14) · DE  
    S. 14: licytacja drewna 30 stycznia 1882 roku. — Odczyt ze skanu · XII 2026
+
+121. [Deutscher Reichsanzeiger, 28 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) · DE  
+   S. 28: zapowiedź. Od 1 listopada nowe stacje Sąpolno, Przechlewo i Nowa Wieś, a na dawniejszych także ruch osobowy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
