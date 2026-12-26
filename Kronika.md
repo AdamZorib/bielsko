@@ -40,9 +40,13 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [76](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
+### Liście z królewskiego lasu
+
+W październiku 1849 roku na liście próśb do pruskiego sejmu była prośba sześciu gmin. Były to Bielsko, [Koczała](https://adamzorib.github.io/koczala/), [Łękinia](https://adamzorib.github.io/lekinia/), [Pieniężnica](https://adamzorib.github.io/pienieznica/), [Brzezie](https://adamzorib.github.io/brzezie/) i [Rzeczenica](https://adamzorib.github.io/rzeczenica/). Chciały latem zbierać w królewskim lesie ściółkę, czyli opadłe liście i igły. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7BERFJ4UCX5LLEOBSVHUO3XL2L6WHAES?issuepage=28) Najpewniej potrzebowały jej do obór, zamiast słomy. Co odpowiedział sejm, nie wiemy.
+
 ### Sąd przyjeżdża do wsi
 
-Po sprawiedliwość trzeba było jechać do [Białego Boru](https://adamzorib.github.io/bialy-bor/). [10](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17) W 1858 roku sędzia zaczął w wyznaczone dni przyjeżdżać do Bölzig. Urzędowe sprawozdanie podaje powód: miało być łatwiej załatwiać sprawy, „w interesie publiczności”. [12](https://www.digitale-sammlungen.de/de/view/bsb10509828?page=488) Na 1897 rok zaplanowano siedem takich dni. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_272_257835)
+Po sprawiedliwość trzeba było jechać do Białego Boru. [10](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17) W 1858 roku sędzia zaczął w wyznaczone dni przyjeżdżać do Bölzig. Urzędowe sprawozdanie podaje powód: miało być łatwiej załatwiać sprawy, „w interesie publiczności”. [12](https://www.digitale-sammlungen.de/de/view/bsb10509828?page=488) Na 1897 rok zaplanowano siedem takich dni. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_272_257835)
 
 Kościoła wieś nie miała. Według książki z 1868 roku katolicy należeli do parafii w Koczale, a ewangelicy do [Pakotulska](https://adamzorib.github.io/pakotulsko/). Szkoła była na miejscu. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
 
@@ -68,6 +72,12 @@ Potem przewodniczący Trabandt sam doniósł o błędzie. Za nieobecnego wyborc
 
 Fragment przemówienia o wyborach w Bölzig ze stenogramu pruskiego sejmu. [16](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286)
 
+### „Pomóżcie, bracia!”
+
+30 lipca 1873 roku o szóstej po południu zrobiło się ciemno. Przyszła burza z ulewą i gradem. Zniszczyła pola Bielska, [Łękini](https://adamzorib.github.io/lekinia/) i Hamra oraz część pól [Koczały](https://adamzorib.github.io/koczala/). Zboże, którego woda nie wmyła w piasek, grad wymłócił na pniu. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y5K6KXI4LSROHQQ47F2P4ZHXVMG5O4CN?issuepage=3)
+
+Ubezpieczonych było tylko trzech większych właścicieli. Reszty nie było na to stać. O pomoc poproszono w gazecie, pod tytułem „Pomóżcie, bracia!” [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y5K6KXI4LSROHQQ47F2P4ZHXVMG5O4CN?issuepage=3) Urząd wycenił szkody na 25 000 talarów. Do końca roku przysłano 227. Podzielono je między najbiedniejszych. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AY4VTQX62VDD7PFJTGC3PZYE7Q5LSHHE?issuepage=4)
+
 ### Choroba z Berlina
 
 Młody mężczyzna pracował w Berlinie razem z dwiema siostrami. W 1879 roku wrócił do Bölzig i zachorował, jako pierwszy we wsi. Potem zachorowały obie siostry i jeszcze ktoś z tego samego domu. Był to tyfus plamisty. [77](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43) Tę chorobę przenoszą wszy. [78](https://pl.wikipedia.org/wiki/Tyfus_plamisty)
@@ -80,15 +90,25 @@ Fragment urzędowego opracowania. W pierwszym wierszu: „Das Dorf Bölzig mit 
 
 Raport podaje, że wieś miała wtedy czterystu mieszkańców. Spis z 1871 roku naliczył ich więcej, 554. [15](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) Nazwisk zmarłych raport nie wymienia.
 
+### Sosny w gospodzie Oppla
+
+W poniedziałek 3 lutego 1879 roku, o dziesiątej rano, w gospodzie Oppla miała się zacząć licytacja. Państwo sprzedawało tam około 2800 grubych sosen z trzech nadleśnictw. Drewno można było spławić Brdą albo Czernicą. Najbliższe stacje kolejowe były w [Białym Borze](https://adamzorib.github.io/bialy-bor/) i w Słosinku, mniej więcej dwie mile od lasów. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HN5FKYJ4YJC5CFSVC4IZGA3PWNGQU2O?issuepage=12) Dwie mile to około piętnastu kilometrów.
+
+![„Holzverkauf”](assets/u_drewno1879.webp)
+
+Po polsku: sprzedaż drewna. Licytacja w gospodzie Oppla w Bielsku. Gazeta z 15 stycznia 1879 roku. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HN5FKYJ4YJC5CFSVC4IZGA3PWNGQU2O?issuepage=12)
+
 ### Dzieci, które nie zamarzły
 
 W marcu 1886 roku gazety od Prus po Bawarię podały straszną wiadomość. W Bölzig pięcioro dzieci zamarzło w drodze do szkoły. Pierwsza miała to napisać gazeta z Grudziądza. [19](https://www.digitale-sammlungen.de/de/view/bsb11483475?page=89) Pismo dla nauczycieli dopisało od siebie łzy, zimno i szczękanie zębami. [20](https://www.digitale-sammlungen.de/de/view/bsb11519451?page=117)
 
-Wyśmiał to berliński tygodnik satyryczny „Kladderadatsch”. „Korespondent gazety z niedbalstwa zamroził w okolicy Bölzig pięcioro małych uczniów”, napisał. Sprawę zbadano i na szczęście żadne z dzieci nie zamarzło. Są tak samo „unverfroren” jak reporter, dodał. To gra słów. „Unverfroren” znaczy po niemiecku „bezczelny”, ale brzmi też jak „niezamarznięty”. [21](https://www.digitale-sammlungen.de/de/view/bsb11464400?page=62) Innego sprostowania nie znaleźliśmy.
+Wyśmiał to berliński tygodnik satyryczny „Kladderadatsch”. „Korespondent gazety z niedbalstwa zamroził w okolicy Bölzig pięcioro małych uczniów”, napisał. Sprawę zbadano i na szczęście żadne z dzieci nie zamarzło. Są tak samo „unverfroren” jak reporter, dodał. To gra słów. „Unverfroren” znaczy po niemiecku „bezczelny”, ale brzmi też jak „niezamarznięty”. [21](https://www.digitale-sammlungen.de/de/view/bsb11464400?page=62)
 
 ![Reporter i pięcioro dzieci](assets/sprostowanie1886.webp)
 
 Żart berlińskiego tygodnika „Kladderadatsch” z fałszywej wiadomości. [21](https://www.digitale-sammlungen.de/de/view/bsb11464400?page=62)
+
+Sprostowała to także poważna prasa. 17 marca 1886 roku berlińska gazeta podała wiadomość z Człuchowa. Dziennik z Grudziądza sam uznał doniesienie o pięciorgu zamarzniętych dzieciach za nieprawdziwe. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KKRYYQX2ECCFWDAJ43AW57WDE3X2EHP?issuepage=3)
 
 ### Koniec wypasu
 
@@ -188,6 +208,12 @@ Franz Fuhlmann trafił na listy cztery razy, zawsze jako ranny: w lutym i w c
 
 ## 1918–1945 · Kwadrans
 
+### Funt wołowiny za dwanaście marek
+
+W sierpniu 1921 roku chrześcijańska gazeta „Aufwärts” wydrukowała ceny z kilku wsi z połowy lipca. Autor chciał pokazać, że na wsi wcale nie żyje się tanio. Państwo płaciło tu swoim pracownikom mniej niż w miastach. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OTDSTJZVP5SCYR7GROMO7HXHJLWU4O3A?issuepage=1) W Bölzig funt wołowiny z kością kosztował 12 marek, a w pobliskim Hamrze 16. Za wieprzowinę było odwrotnie: tu 17, tam 16. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OTDSTJZVP5SCYR7GROMO7HXHJLWU4O3A?issuepage=1) Funt ryżu kosztował w Bölzig 3 marki 75 fenigów, a grochu 2 marki 50. Za prawdziwą kawę żądano w tych wsiach od 24 do 32 marek. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OTDSTJZVP5SCYR7GROMO7HXHJLWU4O3A?issuepage=2)
+
+Były to już drogie lata, bo marka szybko traciła wartość.
+
 ### Wpół do dziesiątej rano
 
 We wtorek 23 września 1924 roku większość ludzi była w polu. O wpół do dziesiątej rano zapaliła się jedna ze stodół, najpewniej przez czyjąś nieostrożność. Wiał silny wiatr, a dachy były ze słomy. W jakiś kwadrans ogień objął prawie całą wieś. [38](https://www.digitale-sammlungen.de/de/view/bsb00001162?page=982)
@@ -200,9 +226,17 @@ Z sześćdziesięciu zagród trzydzieści jeden spaliło się do fundamentów. 
 
 Pierwsze doniesienia mówiły o około czterdziestu zagrodach, trzech czwartych wsi i całych zbiorach spalonych w stodołach. [39](https://www.digitale-sammlungen.de/de/view/bsb00133585?page=591) [40](https://www.digitale-sammlungen.de/de/view/bsb00085861?page=599) Późniejsze opracowanie podaje dwadzieścia siedem. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) Trzymamy się wiadomości z 26 września, bo jest najdokładniejsza.
 
+Powiat nie miał już za co pomagać. Pieniądze wydał na ludzi, którzy bez grosza przyjeżdżali z ziem przyznanych Polsce. Niemiecki fundusz pomocy od razu przysłał 2000 marek. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HHJ5ALJCHOIWUUPJSMYONXSVC5JEBWMG?issuepage=5)
+
+Najpierw podejrzewano, że ogień zaprószyły dzieci. Potem podejrzenie padło na miejscowego karczmarza, bo miał wysoko ubezpieczone budynki. W grudniu go zatrzymano. Ludzie byli bardzo rozgoryczeni. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XZ663AXE73LL3MHPT2LH6P6CRLR4DUEX?issuepage=2) W maju 1925 roku gazeta z Karlsruhe pisała o jego winie jak o rzeczy pewnej. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K6VJFWEBHRYTLQPX3PHZY7YRJ3WHBSLT?issuepage=3) Wyroku nie znaleźliśmy, więc nie wiemy, czy naprawdę podpalił.
+
 ### Dwie szkoły
 
 Trzy lata po pożarze szkoła w Bölzig miała trzy klasy i trzech nauczycieli. Chodziło do niej 110 dzieci, równo 55 chłopców i 55 dziewcząt. Druga szkoła, w Hamrze, miała 41 dzieci. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+### Linia przy szosie
+
+Od 1920 roku na wschód od wsi była granica z Polską. Wzdłuż niej ciągnął się pas, w którym obowiązywały osobne przepisy celne. W lipcu 1930 roku urzędowa gazeta opisała, gdzie ten pas się kończy. Linia szła z [Koczały](https://adamzorib.github.io/koczala/) zachodnią stroną szosy do Bölzig i dalej w stronę [Przechlewa](https://adamzorib.github.io/przechlewo/). Przy nazwie Bölzig dopisano: „włącznie”. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) Cała wieś leżała więc w pasie granicznym.
 
 ### Jak mówiono w Bölzig
 
@@ -229,6 +263,8 @@ Na liście zakładów, które w styczniu 1947 roku przejmowało państwo, są 
 ![Dwa tartaki dla państwa](assets/tartaki1947.webp)
 
 Numery 1067 i 1068 na liście zakładów do przejęcia, ze stycznia 1947 roku. [44](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61)
+
+Właścicieli tartaków znamy też ze starszych niemieckich gazet. W 1920 roku tartak parowy miał w Bölzig L. Gützkow. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WU6F3MH5KIHBZBDQSPKQKFFTQWSHVKC5?issuepage=4) W czerwcu 1938 roku firma Ludwiga Gützkowa przeszła na Ericha. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YE7SZIHRDOP7ZDM3AKFTWAMALVZ6SKMK?issuepage=26) Bruno Knop na początku tego samego roku otworzył filię w Człuchowie. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17) „Guterberg” z powojennej listy to może przekręcony Gützkow, ale to tylko domysł.
 
 ### Telewizor dla gospodyń
 
@@ -304,11 +340,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1823** — Szkoła w Bielsku zamawia kronikę wydaną w Królewcu. [76](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
+**X 1849** — Sześć gmin prosi sejm o ściółkę z królewskiego lasu. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7BERFJ4UCX5LLEOBSVHUO3XL2L6WHAES?issuepage=28)
+
 **1858** — Sędzia zaczyna przyjeżdżać do wsi w wyznaczone dni. [12](https://www.digitale-sammlungen.de/de/view/bsb10509828?page=488)
 
 **18 VIII 1870** — Friedrich Leopold Hinz ranny pod Saint-Privat. [67](https://www.digitale-sammlungen.de/de/view/bsb11532859?page=578)
 
 **1873** — Spór o wybór Johanna Dietza. [16](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286)
+
+**30 VII 1873** — Burza z gradem niszczy pola. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y5K6KXI4LSROHQQ47F2P4ZHXVMG5O4CN?issuepage=3)
+
+**3 II 1879** — Zapowiedziana licytacja sosen w gospodzie Oppla. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HN5FKYJ4YJC5CFSVC4IZGA3PWNGQU2O?issuepage=12)
 
 **1879** — Tyfus plamisty: ponad 50 chorych, 20 zmarłych. [77](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43)
 
@@ -348,9 +390,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [81](https://doi.org/10.5281/zenodo.18330751)
 
+**VII 1921** — Spis cen: funt wołowiny za 12 marek. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OTDSTJZVP5SCYR7GROMO7HXHJLWU4O3A?issuepage=1)
+
 **23 IX 1924** — Pożar niszczy 31 zagród. [38](https://www.digitale-sammlungen.de/de/view/bsb00001162?page=982)
 
+**XII 1924** — Po pożarze zatrzymano karczmarza. Wyroku nie znamy. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XZ663AXE73LL3MHPT2LH6P6CRLR4DUEX?issuepage=2)
+
 **1 V 1927** — Szkoła ma 110 dzieci, szkoła w Hamrze 41. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+**VII 1930** — Urząd wyznacza koniec celnego pasa granicznego. Bölzig leży w pasie. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
+
+**1938** — Tartak Gützkowa przechodzi na Ericha, Knop otwiera filię w Człuchowie. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YE7SZIHRDOP7ZDM3AKFTWAMALVZ6SKMK?issuepage=26) [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17)
 
 **III 1945** — Wieś zajmuje 19. armia. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -800,6 +850,48 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 88. [Dziennik Bałtycki, dodatek Dziennik Człuchowski, 27 VII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82254) · PL  
    Relacja z festynu w Bielsku — Tekst rozpoznany maszynowo · XII 2026
+
+89. [Verhandlungen der Zweiten Kammer, 12 X 1849](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7BERFJ4UCX5LLEOBSVHUO3XL2L6WHAES?issuepage=28) · DE  
+   S. 28: spis próśb do pruskiego sejmu, numer 470 — Odczyt ze skanu · XII 2026
+
+90. [Königsberger Hartungsche Zeitung, 9 VIII 1873](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y5K6KXI4LSROHQQ47F2P4ZHXVMG5O4CN?issuepage=3) · DE  
+   S. 3: „Pomóżcie, bracia!”, prośba z Białego Boru po gradobiciu — Odczyt ze skanu · XII 2026
+
+91. [Kölnische Zeitung, 6 I 1874](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AY4VTQX62VDD7PFJTGC3PZYE7Q5LSHHE?issuepage=4) · DE  
+   S. 4: rozliczenie darów dla poszkodowanych wsi — Odczyt ze skanu · XII 2026
+
+92. [Deutscher Reichsanzeiger, 15 I 1879](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HN5FKYJ4YJC5CFSVC4IZGA3PWNGQU2O?issuepage=12) · DE  
+   S. 12: ogłoszenie o sprzedaży drewna w gospodzie Oppla — Odczyt ze skanu · XII 2026
+
+93. [Norddeutsche allgemeine Zeitung, 17 III 1886](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KKRYYQX2ECCFWDAJ43AW57WDE3X2EHP?issuepage=3) · DE  
+   S. 3: wiadomość z Człuchowa z 13 marca: „Gesellige” prostuje — Odczyt ze skanu · XII 2026
+
+94. [Berliner Abendpost, 7 XI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WU6F3MH5KIHBZBDQSPKQKFFTQWSHVKC5?issuepage=4) · DE  
+   S. 4: ogłoszenie tartaku L. Gützkow — Tekst rozpoznany maszynowo · XII 2026
+
+95. [Aufwärts, 19 VIII 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OTDSTJZVP5SCYR7GROMO7HXHJLWU4O3A?issuepage=1) · DE  
+   S. 1: ceny mięsa w Bölzig i innych wsiach w połowie lipca — Tekst rozpoznany maszynowo · XII 2026
+
+96. [Aufwärts, 19 VIII 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OTDSTJZVP5SCYR7GROMO7HXHJLWU4O3A?issuepage=2) · DE  
+   S. 2: ceny ryżu, grochu, kawy i mydła — Odczyt ze skanu · XII 2026
+
+97. [Annaburger Zeitung, 11 X 1924](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HHJ5ALJCHOIWUUPJSMYONXSVC5JEBWMG?issuepage=5) · DE  
+   S. 5: pusta kasa powiatu i 2000 marek pomocy — Tekst rozpoznany maszynowo · XII 2026
+
+98. [Harburger Tageblatt, 20 XII 1924](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XZ663AXE73LL3MHPT2LH6P6CRLR4DUEX?issuepage=2) · DE  
+   S. 2: zatrzymanie po pożarze Bölzig — Odczyt ze skanu · XII 2026
+
+99. [Badische Presse, 2 V 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K6VJFWEBHRYTLQPX3PHZY7YRJ3WHBSLT?issuepage=3) · DE  
+   S. 3: artykuł o przyczynach pożarów, wśród przykładów Bölzig — Odczyt ze skanu · XII 2026
+
+100. [Deutscher Reichsanzeiger, 22 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) · DE  
+   S. 1: przebieg linii zamykającej celny pas graniczny — Odczyt ze skanu · XII 2026
+
+101. [Deutscher Reichsanzeiger, 16 II 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17) · DE  
+   S. 17: filia tartaku Brunona Knopa w Człuchowie — Tekst rozpoznany maszynowo · XII 2026
+
+102. [Deutscher Reichsanzeiger, 8 VI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YE7SZIHRDOP7ZDM3AKFTWAMALVZ6SKMK?issuepage=26) · DE  
+   S. 26: firma Ludwiga Gützkowa przechodzi na Ericha — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
