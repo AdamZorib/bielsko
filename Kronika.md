@@ -300,9 +300,11 @@ Na liście zakładów, które w styczniu 1947 roku przejmowało państwo, są 
 
 Numery 1067 i 1068 na liście zakładów do przejęcia, ze stycznia 1947 roku. [44](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61)
 
-Właścicieli tartaków znamy też ze starszych niemieckich gazet. W listopadzie 1905 roku sąd w Człuchowie wpisał do swojej księgi tartak parowy Ludwiga Gützkowa z Bölzig. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R724GY5XFAG4GBZQHOIPQ4XLNCM7RTCW?issuepage=31) Miał go jeszcze w 1920 roku. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WU6F3MH5KIHBZBDQSPKQKFFTQWSHVKC5?issuepage=4) W czerwcu 1938 roku firma Ludwiga Gützkowa przeszła na Ericha. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YE7SZIHRDOP7ZDM3AKFTWAMALVZ6SKMK?issuepage=26) Bruno Knop na początku tego samego roku otworzył filię w Człuchowie. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17) „Guterberg” z powojennej listy to może przekręcony Gützkow, ale to tylko domysł.
+Właścicieli tartaków znamy też ze starszych niemieckich gazet. W listopadzie 1905 roku sąd w Człuchowie wpisał do swojej księgi tartak parowy Ludwiga Gützkowa z Bölzig. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R724GY5XFAG4GBZQHOIPQ4XLNCM7RTCW?issuepage=31) Miał go jeszcze w 1920 roku. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WU6F3MH5KIHBZBDQSPKQKFFTQWSHVKC5?issuepage=4) W czerwcu 1938 roku firma Ludwiga Gützkowa przeszła na Ericha. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YE7SZIHRDOP7ZDM3AKFTWAMALVZ6SKMK?issuepage=26) Bruno Knop na początku tego samego roku otworzył filię w Człuchowie. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17) W książce telefonicznej z 1942 roku przy tartaku obok dworca jest nadal „Gützkow, L.”. [130](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n381/mode/1up) Na liście z lutego 1947 roku zamiast „Guterberga” jest „Gutenberg”. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) To najpewniej przekręcony Gützkow.
 
 W Bielsku była też firma młynarska. Od 1 stycznia 1905 roku prowadzili ją razem Willy Wenzel i Wilhelm Müller. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJVEBTHF4I3H3C52DGV2FWSI2S5EMTZZ?issuepage=44) Firma „Wenzel i Müller” zniknęła z księgi w październiku 1930 roku. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZGIKSDCSIGPXA6N2SSUYPIS2TMDXVD5Z?issuepage=14)
+
+W 1942 roku telefon miała też Hilde Breitzke z młyna, „Bölzig-Mühle”. [130](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n381/mode/1up) Na liście z marca 1947 roku jest jeszcze stacja benzynowa Hansa Ebersbacha w Bielsku. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up)
 
 ### Telewizor dla gospodyń
 
@@ -1049,6 +1051,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 127. [Berliner Morgen-Zeitung, 17 XII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K5FJQONFLJHAE5KN5DOW7C53E2FOKII6?issuepage=6) · DE  
    S. 6: „Versuchte Bestechung eines Schöffenrichters”, wyrok sądu w Człuchowie. — Odczyt ze skanu · XII 2026
+
+128. [Szczeciński Dziennik Wojewódzki, nr 3, 14 II 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) · PL  
+   Poz. 19, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 47, nr 1634 i 1654: tartaki, Bruno Knopp i „Gutenberg”. — Odczyt ze skanu · XII 2026
+
+129. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) · PL  
+   Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 185, nr 4809: stacja benzynowa, Hans Ebersbach, „Bielsko Pomorskie, gm. Koczała”. — Odczyt ze skanu · XII 2026
+
+130. [Reichs-Telefonbuch 1942, t. 3 (Drachhausen–Kaprun)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n381/mode/1up) · DE  
+   S. 366, centrala Flötenstein: „Gützkow, L., Sägewerk, Bölzig, Bahnhof” i „Breitzke, Hilde, Bölzig-Mühle”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
