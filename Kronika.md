@@ -186,6 +186,12 @@ W sierpniu 1901 roku kolej szukała firm, które postawią budynki na przystan
 
 Kolej szuka firm, które postawią budynki w Nowej Brdzie, Bielsku i Koczale. [33](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1523)
 
+### Dwadzieścia marek na wódkę
+
+W 1903 roku wybierano posłów do parlamentu Niemiec. Otto Böckler, antysemita, dostał w Bölzig 50 głosów, a liberał Wagner 16. Tak podała gazeta antysemitów. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TVU5JHRNH2DENFNA7GMZS4ES6AC2EBQL?issuepage=2)
+
+Przegrany kandydat socjaldemokratów zarzucił antysemitom, że pomogła im wódka. Ich gazeta odpowiedziała listem z powiatu. Napisano w nim, że to liberałowie dali do Bölzig dwadzieścia marek na wódkę i piwo. Podpitym wyborcom miano przy wejściu wciskać do ręki kartkę z nazwiskiem Wagnera. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TVU5JHRNH2DENFNA7GMZS4ES6AC2EBQL?issuepage=2) Napisał to przeciwnik, więc nie wiemy, czy tak było.
+
 ### Lato 1911 roku
 
 W lipcu 1911 roku niemiecka gazeta w Pensylwanii podała wiadomość ze starego kraju. Na wybudowaniach Bölzig spłonęła w pożarze czternastoletnia siostra gospodarza Beckera. [36](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1911-07-13_1) We wrześniu ta sama gazeta napisała, że na dworcu w Miastku pociąg przejechał tartacznika Beckera z Bölzig. [37](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1911-09-14_1) Czy ci dwaj Beckerowie byli rodziną, nie wiemy.
@@ -381,6 +387,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 X 1902** — Zapowiedziane otwarcie stacji, na razie dla towarów. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357313/page/n1)
 
 **1902** — Dworzec jest gotowy. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
+
+**1903** — Antysemita Böckler dostaje 50 głosów, liberał Wagner 16. Tak podała gazeta antysemitów. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TVU5JHRNH2DENFNA7GMZS4ES6AC2EBQL?issuepage=2)
 
 **1 XII 1910** — Spis: 760 mieszkańców. [35](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -892,6 +900,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 102. [Deutscher Reichsanzeiger, 8 VI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YE7SZIHRDOP7ZDM3AKFTWAMALVZ6SKMK?issuepage=26) · DE  
    S. 26: firma Ludwiga Gützkowa przechodzi na Ericha — Tekst rozpoznany maszynowo · XII 2026
+
+103. [Staatsbürger-Zeitung, 22 X 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TVU5JHRNH2DENFNA7GMZS4ES6AC2EBQL?issuepage=2) · DE  
+   S. 2: list o wódce przed wyborami. Gazeta antysemitów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
