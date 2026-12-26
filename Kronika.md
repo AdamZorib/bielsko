@@ -40,7 +40,7 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [76](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
-### Sześćset talarów
+### Licytacja gospodarstwa Döra
 
 W lutym 1848 roku sąd w Czarnem ogłosił licytację gospodarstwa w Bielsku. Należało do Johanna Michaela Döra. Nazwisko jest w druku słabo czytelne i mogło brzmieć trochę inaczej. Gospodarstwo wyceniono na 600 talarów. Termin wyznaczono na 15 czerwca, a potem jeszcze raz na 3 października. [112](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n239/mode/1up) [113](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n730/mode/1up) Czy ktoś kupił gospodarstwo, nie wiemy.
 
@@ -56,8 +56,6 @@ Bielsko miało prawo paść bydło na łąkach [Koczały](https://adamzorib.gith
 
 Po sprawiedliwość trzeba było jechać do Białego Boru. [10](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17) W 1858 roku sędzia zaczął w wyznaczone dni przyjeżdżać do Bölzig. Urzędowe sprawozdanie podaje powód: miało być łatwiej załatwiać sprawy, „w interesie publiczności”. [12](https://www.digitale-sammlungen.de/de/view/bsb10509828?page=488) Na 1897 rok zaplanowano siedem takich dni. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_272_257835)
 
-Kościoła wieś nie miała. Według książki z 1868 roku katolicy należeli do parafii w Koczale, a ewangelicy do [Pakotulska](https://adamzorib.github.io/pakotulsko/). Szkoła była na miejscu. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) W listopadzie 1899 roku ewangelików z Bielska przydzielono do nowej parafii w [Koczale](https://adamzorib.github.io/koczala/). [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18) Jej siedzibę przeniesiono tam z Dźwierzna w maju 1900 roku. [32](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=192)
-
 ### Z Białego Boru do Człuchowa
 
 Według spisu ze stycznia 1862 roku Bielsko odłączono od komisji sądowej w Białym Borze. Odtąd należało do sądu w Człuchowie. Razem z nim przeszły małe osady, między innymi Eisenbrück, dzisiejsza Żołna, Eisenhammer, Pflastermühle i Röske. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=6)
@@ -68,7 +66,11 @@ Wiersz ze spisu z 1862 roku. Po lewej Bielsko (Bölzig) z małymi osadami, w�
 
 Sędzia dalej miał przyjeżdżać do wsi. Ten sam zeszyt podaje, że w Bielsku zarządzono dni sądowe. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=3)
 
-### Numer 768
+### Do kościoła w innej wsi
+
+Kościoła wieś nie miała. Według książki z 1868 roku katolicy należeli do parafii w Koczale, a ewangelicy do [Pakotulska](https://adamzorib.github.io/pakotulsko/). Szkoła była na miejscu. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) W listopadzie 1899 roku ewangelików z Bielska przydzielono do nowej parafii w [Koczale](https://adamzorib.github.io/koczala/). [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18) Jej siedzibę przeniesiono tam z Dźwierzna w maju 1900 roku. [32](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=192)
+
+### Ranny pod Saint-Privat
 
 18 sierpnia 1870 roku, w wojnie z Francją, 3. Pułk Gwardii Pieszej walczył w bitwie pod Saint-Privat. Na liście jego rannych pod numerem 768 jest Friedrich Leopold Hinz z Bölzig. [67](https://www.digitale-sammlungen.de/de/view/bsb11532859?page=578)
 
@@ -80,6 +82,12 @@ Przy niektórych nazwiskach dopisano, że ranny potem zmarł. Przy Hinzu nic tak
 
 ## 1871–1918 · Mróz, bliźnięta i pociąg
 
+### „Pomóżcie, bracia!”
+
+30 lipca 1873 roku o szóstej po południu zrobiło się ciemno. Przyszła burza z ulewą i gradem. Zniszczyła pola Bielska, [Łękini](https://adamzorib.github.io/lekinia/) i Hamra oraz część pól [Koczały](https://adamzorib.github.io/koczala/). Zboże, którego woda nie wmyła w piasek, grad wymłócił na pniu. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y5K6KXI4LSROHQQ47F2P4ZHXVMG5O4CN?issuepage=3)
+
+Ubezpieczonych było tylko trzech większych właścicieli. Reszty nie było na to stać. O pomoc poproszono w gazecie, pod tytułem „Pomóżcie, bracia!” [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y5K6KXI4LSROHQQ47F2P4ZHXVMG5O4CN?issuepage=3) Urząd wycenił szkody na 25 000 talarów. Do końca roku przysłano 227. Podzielono je między najbiedniejszych. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AY4VTQX62VDD7PFJTGC3PZYE7Q5LSHHE?issuepage=4)
+
 ### Dwóch Johannów Dietzów
 
 W 1873 roku wybierano posłów do pruskiego sejmu. Najpierw zwykli wyborcy, podzieleni według podatków na trzy grupy, wybierali elektorów. W Bölzig w drugiej grupie wygrał Johann Dietz. Kłopot w tym, że na liście było dwóch ludzi o tym nazwisku. Jeden był gospodarzem na połowie gospodarstwa, drugi miał tylko chatę. W protokole zapisano, że wygrał gospodarz, i nikt się nie sprzeciwił. [16](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286)
@@ -90,11 +98,15 @@ Potem przewodniczący Trabandt sam doniósł o błędzie. Za nieobecnego wyborc
 
 Fragment przemówienia o wyborach w Bölzig ze stenogramu pruskiego sejmu. [16](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286)
 
-### „Pomóżcie, bracia!”
+### Sosny w gospodzie Oppla
 
-30 lipca 1873 roku o szóstej po południu zrobiło się ciemno. Przyszła burza z ulewą i gradem. Zniszczyła pola Bielska, [Łękini](https://adamzorib.github.io/lekinia/) i Hamra oraz część pól [Koczały](https://adamzorib.github.io/koczala/). Zboże, którego woda nie wmyła w piasek, grad wymłócił na pniu. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y5K6KXI4LSROHQQ47F2P4ZHXVMG5O4CN?issuepage=3)
+W poniedziałek 3 lutego 1879 roku, o dziesiątej rano, w gospodzie Oppla miała się zacząć licytacja. Państwo sprzedawało tam około 2800 grubych sosen z trzech nadleśnictw. Drewno można było spławić Brdą albo Czernicą. Najbliższe stacje kolejowe były w [Białym Borze](https://adamzorib.github.io/bialy-bor/) i w Słosinku, mniej więcej dwie mile od lasów. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HN5FKYJ4YJC5CFSVC4IZGA3PWNGQU2O?issuepage=12) Dwie mile to około piętnastu kilometrów.
 
-Ubezpieczonych było tylko trzech większych właścicieli. Reszty nie było na to stać. O pomoc poproszono w gazecie, pod tytułem „Pomóżcie, bracia!” [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y5K6KXI4LSROHQQ47F2P4ZHXVMG5O4CN?issuepage=3) Urząd wycenił szkody na 25 000 talarów. Do końca roku przysłano 227. Podzielono je między najbiedniejszych. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AY4VTQX62VDD7PFJTGC3PZYE7Q5LSHHE?issuepage=4)
+![„Holzverkauf”](assets/u_drewno1879.webp)
+
+Po polsku: sprzedaż drewna. Licytacja w gospodzie Oppla w Bielsku. Gazeta z 15 stycznia 1879 roku. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HN5FKYJ4YJC5CFSVC4IZGA3PWNGQU2O?issuepage=12)
+
+Drewno licytowano u Oppla także w innych latach. Na 5 lutego 1875 roku zapowiedziano około 3000 pni. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4XHO2QYPZ67VCUTXJ2AZB6HZU47B2ACB?issuepage=14) W styczniu 1882 roku wyznaczono dwa terminy. Dziewiątego miało pójść około 2000 pni, a trzydziestego około 3000. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/43K4PKADUYT7HYUWFNJJGX4VEQ3UK7GZ?issuepage=7) [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HERPZEM2Y23UF6LTSTIUUMWDCQBOZDZ2?issuepage=14)
 
 ### Choroba z Berlina
 
@@ -107,16 +119,6 @@ Zachorowało ponad pięćdziesiąt osób. Dwadzieścia umarło. W styczniu 1880
 Fragment urzędowego opracowania. W pierwszym wierszu: „Das Dorf Bölzig mit 400 Einwohnern”, czyli wieś Bielsko z 400 mieszkańcami. [77](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43)
 
 Raport podaje, że wieś miała wtedy czterystu mieszkańców. Spis z 1871 roku naliczył ich więcej, 554. [15](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) Nazwisk zmarłych raport nie wymienia.
-
-### Sosny w gospodzie Oppla
-
-W poniedziałek 3 lutego 1879 roku, o dziesiątej rano, w gospodzie Oppla miała się zacząć licytacja. Państwo sprzedawało tam około 2800 grubych sosen z trzech nadleśnictw. Drewno można było spławić Brdą albo Czernicą. Najbliższe stacje kolejowe były w [Białym Borze](https://adamzorib.github.io/bialy-bor/) i w Słosinku, mniej więcej dwie mile od lasów. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HN5FKYJ4YJC5CFSVC4IZGA3PWNGQU2O?issuepage=12) Dwie mile to około piętnastu kilometrów.
-
-![„Holzverkauf”](assets/u_drewno1879.webp)
-
-Po polsku: sprzedaż drewna. Licytacja w gospodzie Oppla w Bielsku. Gazeta z 15 stycznia 1879 roku. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HN5FKYJ4YJC5CFSVC4IZGA3PWNGQU2O?issuepage=12)
-
-Drewno licytowano u Oppla także w innych latach. Na 5 lutego 1875 roku zapowiedziano około 3000 pni. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4XHO2QYPZ67VCUTXJ2AZB6HZU47B2ACB?issuepage=14) W styczniu 1882 roku wyznaczono dwa terminy. Dziewiątego miało pójść około 2000 pni, a trzydziestego około 3000. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/43K4PKADUYT7HYUWFNJJGX4VEQ3UK7GZ?issuepage=7) [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HERPZEM2Y23UF6LTSTIUUMWDCQBOZDZ2?issuepage=14)
 
 ### Dzieci, które nie zamarzły
 
@@ -134,23 +136,21 @@ Sprostowała to także poważna prasa. 17 marca 1886 roku berlińska gazeta pod
 
 Gospodarze z Bölzig mieli stare prawo do wypasu zwierząt w państwowym lesie. Państwo to prawo wykupywało. W 1886 roku małżeństwo Trappów miało dostać za nie 553 marki, a spadkobiercy Carla Wilhelma Brüske prawie 358. [22](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=499)
 
-### Czterdzieści cztery lata różnicy
+### Dwaj nauczyciele
 
-Około 1887 roku szkoła w Bölzig miała 165 uczniów. Uczyło ich dwóch ludzi. Karl Orthmann, ewangelik, urodził się w 1822 roku i skończył szkołę dla nauczycieli w 1841. Paul Rendschmidt, katolik, urodził się w 1866 roku i skończył taką szkołę w 1886. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Orthmann uczył we wsi co najmniej od 1867 roku. W 1889 roku był już na emeryturze. [13](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=448) [23](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=218)
+Około 1887 roku szkoła w Bölzig miała 165 uczniów. Uczyło ich dwóch ludzi. Karl Orthmann, ewangelik, urodził się w 1822 roku i skończył szkołę dla nauczycieli w 1841. Paul Rendschmidt, katolik, urodził się w 1866 roku i skończył taką szkołę w 1886. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Orthmann uczył we wsi co najmniej od 1867 roku. W 1889 roku był już na emeryturze. [13](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=448) [23](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=218) Dzieci obu wyznań uczyły się w jednej szkole. [61](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=26)
 
-### Zanim powiedzą „tak”
+### Umowa przed ślubem
 
 18 października 1887 roku do sądu w [Człuchowie](https://adamzorib.github.io/czluchow/) przyszła Henriette Jacks z Bölzig. Był z nią ojciec, handlarz Isack Jacks. Przyszedł też jej narzeczony, handlarz Aron Rosenberg z [Olszanowa](https://adamzorib.github.io/olszanowo/). [80](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=640)
 
-Przed ślubem podpisali umowę. Henriette i Aron nie będą mieli wspólnego majątku. To, co ona ma, zostaje jej. Tak samo wszystko, co jeszcze dostanie w spadku albo w prezencie. Po ślubie zamierzali zamieszkać w Bölzig. [80](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=640) Najpewniej byli Żydami. Trzy lata później spis podał we wsi osiemnastu Żydów. [27](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+Przed ślubem podpisali umowę. Henriette i Aron nie będą mieli wspólnego majątku. To, co ona ma, zostaje jej. Tak samo wszystko, co jeszcze dostanie w spadku albo w prezencie. Po ślubie zamierzali zamieszkać w Bölzig. [80](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=640) Najpewniej byli Żydami. W 1890 roku spis podał we wsi osiemnastu Żydów. [27](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 ### Fałszywe pismo
 
-We wrześniu 1889 roku oszust Johannes Müller pokazał teściowi, leśniczemu z [Polnicy](https://adamzorib.github.io/polnica/), pismo urzędu. Miał od 15 września objąć jedyną posadę dla nauczyciela katolika w Bölzig. Pismo sfałszował. Nikt mu tej posady nie dał. Potem uciekł do Ameryki, wrócił i sam zgłosił się do prokuratora. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836) Całą historię opowiada kronika Polnicy.
+We wrześniu 1889 roku oszust Johannes Müller pokazał teściowi, leśniczemu z [Polnicy](https://adamzorib.github.io/polnica/), pismo urzędu. Miał od 15 września objąć jedyną posadę dla nauczyciela katolika w Bölzig. Pismo sfałszował. Nikt mu tej posady nie dał. Potem uciekł do Ameryki, wrócił i sam zgłosił się do prokuratora. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836) Całą historię opowiada [kronika Polnicy](https://adamzorib.github.io/polnica/#oszust).
 
-Prawdziwi nauczyciele uczyli w jednej szkole dzieci obu wyznań. [61](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=26) W 1890 roku we wsi mieszkało 576 osób: 302 ewangelików, 256 katolików i osiemnastu Żydów. [27](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
-
-### Młocarnia i wóz
+### Dwa wypadki przy pracy
 
 W grudniu 1889 roku gazeta podała wiadomość z Bölzig. W leśniczówce Kaltfließ ludzie pracowali przy młocarni. Walec maszyny tak poranił jednemu z nich prawą rękę, że trzeba było ją amputować. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.305.8452559)
 
@@ -170,7 +170,7 @@ Głodne zwierzęta ruszyły w drogę same i weszły w bagno. Gospodarz znalaz
 
 W 1893 roku zaczęto przygotowania do budowy szosy z Pakotulska przez Koczałę do Białego Boru. Mieszkańcy Przechlewa chcieli, żeby poszła przez Bölzig. Łatwiej byłoby wtedy wozić drewno z państwowego lasu. Sejmik powiatowy odmówił, bo wyszłoby dużo drożej. Przechlewo wysłało więc petycję „z wieloma podpisami”. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_188_246258) Odpowiedzi nie znaleźliśmy.
 
-Dwa lata później przynajmniej most miał być nowy. W listopadzie 1895 roku szukano kogoś, kto zbuduje drewniany most przez Brdę na drodze z Przechlewa do Bölzig. Koszt wyceniono na 2500 marek. Na oferty czekano do 30 listopada, do dziesiątej rano. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_270_257594/page/n5)
+W listopadzie 1895 roku szukano kogoś, kto zbuduje drewniany most przez Brdę na drodze z Przechlewa do Bölzig. Koszt wyceniono na 2500 marek. Na oferty czekano do 30 listopada, do dziesiątej rano. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_270_257594/page/n5)
 
 ### Kolej w planach
 
@@ -214,11 +214,11 @@ Przegrany kandydat socjaldemokratów zarzucił antysemitom, że pomogła im wód
 
 Böckler wygrał dopiero w drugiej turze, 25 czerwca. W dwóch powiatach dostał razem 13 383 głosy. [117](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_150_164337/page/n1) Więcej o tych wyborach jest w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#wybory1903).
 
-### Lato 1911 roku
+### Pożar i wypadek w 1911 roku
 
 W lipcu 1911 roku niemiecka gazeta w Pensylwanii podała wiadomość ze starego kraju. Na wybudowaniach Bölzig spłonęła w pożarze czternastoletnia siostra gospodarza Beckera. [36](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1911-07-13_1) We wrześniu ta sama gazeta napisała, że na dworcu w Miastku pociąg przejechał tartacznika Beckera z Bölzig. [37](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1911-09-14_1) Czy ci dwaj Beckerowie byli rodziną, nie wiemy.
 
-Spis z grudnia 1910 roku naliczył w Bölzig 760 osób. Tylu mieszkańców wieś nigdy wcześniej nie miała. [35](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+### Odznaczenie dla robotnika leśnego
 
 W kwietniu 1912 roku robotnik leśny Johann Hinz z Bölzig dostał państwowe odznaczenie, brązowe „Allgemeines Ehrenzeichen”. Na tej samej liście byli między innymi kolejarze i dwaj robotnicy rolni. Za co je dostał, gazeta urzędowa nie podała. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E774EFRSH7BCXIWXLDWWDOYDNNOJK5PH?issuepage=1)
 
@@ -234,7 +234,7 @@ W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rann
 
 Oto te nazwiska. Na listach z 1914 roku: Gustav Wentzel, Ernst Schulz, Leo Albrecht. Z 1915 roku: Hermann Becker, Hermann Rütz, Felix Oppel, Albert Zimmermann, Karl Gast. Z 1916 roku: Paul Krause, Martin Stolpmann, Leo Kuß, Hubert Harder, Paul Zimmermann, Paul Wruck. Z 1917 roku: Franz Lietz, Franz Völz, Wilhelm Wenzel, Wilhelm Becker, Peter Becker, Hermann Lietz, Wilhelm Gast. Z 1918 roku: Reinhold Voß, August Wehner, Albert Lietz, Heinrich Dahlke, Robert Scharmer. [81](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
-Franz Fuhlmann trafił na listy cztery razy, zawsze jako ranny: w lutym i w czerwcu 1915, w październiku 1916 i w maju 1918 roku. [81](https://doi.org/10.5281/zenodo.18330751) W 1915 i 1916 roku podano ten sam pułk gwardii, ale na pierwszej liście pułk artylerii. Czy to wciąż ten sam człowiek, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+Franz Fuhlmann trafił na listy cztery razy, zawsze jako ranny: w lutym i w czerwcu 1915, w październiku 1916 i w maju 1918 roku. [81](https://doi.org/10.5281/zenodo.18330751) Na pierwszej liście podano pułk artylerii, na drugiej i trzeciej 2. pułk gwardii pieszej. Czy to wciąż ten sam człowiek, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ### Para kur dla sędziego
 
@@ -242,7 +242,7 @@ W czasie wojny państwo zajmowało zboże i gospodarze nie mogli nim swobodnie
 
 Sąd skazał go na miesiąc więzienia za przekupstwo i na trzy miesiące za zboże. Żona miała zapłacić 100 marek grzywny. Opisała to w grudniu gazeta z Berlina. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K5FJQONFLJHAE5KN5DOW7C53E2FOKII6?issuepage=6)
 
-## 1918–1945 · Kwadrans
+## 1918–1945 · Wielki pożar i nowa granica
 
 ### Funt wołowiny za dwanaście marek
 
@@ -250,7 +250,7 @@ W sierpniu 1921 roku chrześcijańska gazeta „Aufwärts” wydrukowała ceny
 
 Były to już drogie lata, bo marka szybko traciła wartość.
 
-### Wpół do dziesiątej rano
+### Wielki pożar
 
 We wtorek 23 września 1924 roku większość ludzi była w polu. O wpół do dziesiątej rano zapaliła się jedna ze stodół, najpewniej przez czyjąś nieostrożność. Wiał silny wiatr, a dachy były ze słomy. W jakiś kwadrans ogień objął prawie całą wieś. [38](https://www.digitale-sammlungen.de/de/view/bsb00001162?page=982)
 
@@ -270,7 +270,11 @@ Najpierw podejrzewano, że ogień zaprószyły dzieci. Potem podejrzenie padło 
 
 Trzy lata po pożarze szkoła w Bölzig miała trzy klasy i trzech nauczycieli. Chodziło do niej 110 dzieci, równo 55 chłopców i 55 dziewcząt. Druga szkoła, w Hamrze, miała 41 dzieci. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
-### Linia przy szosie
+### Miłośnik drzew
+
+W 1929 roku do niemieckiego towarzystwa miłośników drzew należał pomocnik leśniczego z Bölzig o nazwisku Kudssus. [74](https://archive.org/details/DDG_MV_1929)
+
+### Wieś w pasie granicznym
 
 Od 1920 roku na wschód od wsi była granica z Polską. Wzdłuż niej ciągnął się pas, w którym obowiązywały osobne przepisy celne. W lipcu 1930 roku urzędowa gazeta opisała, gdzie ten pas się kończy. Linia szła z [Koczały](https://adamzorib.github.io/koczala/) zachodnią stroną szosy do Bölzig i dalej w stronę [Przechlewa](https://adamzorib.github.io/przechlewo/). Przy nazwie Bölzig dopisano: „włącznie”. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) Cała wieś leżała więc w pasie granicznym.
 
@@ -280,31 +284,33 @@ W 1935 roku Fritz Tita opisał niemiecką gwarę okolic Bobolic. Bielsko leża
 
 ### Dom z podcieniem
 
-W 1938 roku wydano książkę o dawnych domach chłopskich. Jest w niej plan chałupy z Bölzig. Z przodu dach opierał się na pięciu słupach, a pośrodku domu stał gruby murowany komin. [42](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) Czy ten dom jeszcze wtedy istniał, nie wiemy. W 1929 roku do niemieckiego towarzystwa miłośników drzew należał pomocnik leśniczego z Bölzig o nazwisku Kudssus. [74](https://archive.org/details/DDG_MV_1929)
+W 1938 roku wydano książkę o dawnych domach chłopskich. Jest w niej plan chałupy z Bölzig. Z przodu dach opierał się na pięciu słupach, a pośrodku domu stał gruby murowany komin. [42](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) Czy ten dom jeszcze wtedy istniał, nie wiemy.
 
-W 1939 roku gmina miała 704 mieszkańców. [3](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+### Tartaki i młyn przed wojną
+
+W listopadzie 1905 roku sąd w Człuchowie wpisał do swojej księgi tartak parowy Ludwiga Gützkowa z Bölzig. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R724GY5XFAG4GBZQHOIPQ4XLNCM7RTCW?issuepage=31) Miał go jeszcze w 1920 roku. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WU6F3MH5KIHBZBDQSPKQKFFTQWSHVKC5?issuepage=4) W czerwcu 1938 roku firma przeszła na Ericha. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YE7SZIHRDOP7ZDM3AKFTWAMALVZ6SKMK?issuepage=26) Bruno Knop, właściciel drugiego tartaku, na początku tego samego roku otworzył filię w Człuchowie. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17) Lista z 1947 roku pisze go przez dwa „p”. [44](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61) W książce telefonicznej z 1942 roku przy tartaku obok dworca jest nadal „Gützkow, L.”. [130](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n381/mode/1up)
+
+Była też firma młynarska. Od 1 stycznia 1905 roku prowadzili ją razem Willy Wenzel i Wilhelm Müller. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJVEBTHF4I3H3C52DGV2FWSI2S5EMTZZ?issuepage=44) Firma „Wenzel i Müller” zniknęła z księgi w październiku 1930 roku. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZGIKSDCSIGPXA6N2SSUYPIS2TMDXVD5Z?issuepage=14)
+
+W 1942 roku telefon miała też Hilde Breitzke z młyna, „Bölzig-Mühle”. [130](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n381/mode/1up)
 
 ### Cieśla z Volkssturmu
 
-Z lat wojny mamy jeden ślad. Pod koniec wojny Niemcy wcielali cywilów do oddziałów nazywanych Volkssturmem. W spisie zaginionych z takich oddziałów powiatu człuchowskiego jest cieśla Paul Hinz, rocznik 1897. Przy nazwisku stoi Bölzig. Gdzie i kiedy widziano go ostatni raz, spis nie podaje. [68](https://archive.org/details/vc-vermiss)
+Pod koniec wojny Niemcy wcielali cywilów do oddziałów nazywanych Volkssturmem. W spisie zaginionych z takich oddziałów powiatu człuchowskiego jest cieśla Paul Hinz, rocznik 1897. Przy nazwisku stoi Bölzig. Gdzie i kiedy widziano go ostatni raz, spis nie podaje. [68](https://archive.org/details/vc-vermiss)
 
 ## 1945–1989 · Tartak z dala od wsi
 
-W marcu 1945 roku Bielsko zajęła radziecka 19. armia, razem z Koczałą i [Łękinią](https://adamzorib.github.io/lekinia/). [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) We wrześniu 1947 roku mieszkało tu 68 rodzin polskich i 33 ukraińskie. Ukraińców wojsko wysiedliło z południowego wschodu Polski w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Skąd przyjechały polskie rodziny, nie wiemy. To największa luka w tej kronice.
+W marcu 1945 roku Bielsko zajęła radziecka 19. armia, razem z Koczałą i [Łękinią](https://adamzorib.github.io/lekinia/). [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) We wrześniu 1947 roku mieszkało tu 68 rodzin polskich i 33 ukraińskie. Ukraińców wojsko wysiedliło z południowego wschodu Polski w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Skąd przyjechały polskie rodziny, nie wiemy.
 
 ### Dwa tartaki, potem jeden
 
-Na liście zakładów, które w styczniu 1947 roku przejmowało państwo, są dwa tartaki z Bielska. Jeden należał do Guterberga, drugi do Brunona Knoppa. [44](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61) Został jeden, większy. Na początku 1968 roku był wśród najlepszych z czternastu tartaków swojego przedsiębiorstwa. Całe przedsiębiorstwo wysyłało wtedy deski do Wielkiej Brytanii, Francji i zachodnich Niemiec. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68757)
+Na liście zakładów, które w styczniu 1947 roku przejmowało państwo, są dwa tartaki z Bielska. Jeden należał do Guterberga, drugi do Brunona Knoppa. [44](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61) Na liście z lutego zamiast „Guterberga” jest „Gutenberg”. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) To najpewniej przekręcony Gützkow. Został jeden tartak, większy. Na początku 1968 roku był wśród najlepszych z czternastu tartaków swojego przedsiębiorstwa. Całe przedsiębiorstwo wysyłało wtedy deski do Wielkiej Brytanii, Francji i zachodnich Niemiec. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68757)
 
 ![Dwa tartaki dla państwa](assets/tartaki1947.webp)
 
 Numery 1067 i 1068 na liście zakładów do przejęcia, ze stycznia 1947 roku. [44](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61)
 
-Właścicieli tartaków znamy też ze starszych niemieckich gazet. W listopadzie 1905 roku sąd w Człuchowie wpisał do swojej księgi tartak parowy Ludwiga Gützkowa z Bölzig. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R724GY5XFAG4GBZQHOIPQ4XLNCM7RTCW?issuepage=31) Miał go jeszcze w 1920 roku. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WU6F3MH5KIHBZBDQSPKQKFFTQWSHVKC5?issuepage=4) W czerwcu 1938 roku firma Ludwiga Gützkowa przeszła na Ericha. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YE7SZIHRDOP7ZDM3AKFTWAMALVZ6SKMK?issuepage=26) Bruno Knop na początku tego samego roku otworzył filię w Człuchowie. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17) W książce telefonicznej z 1942 roku przy tartaku obok dworca jest nadal „Gützkow, L.”. [130](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n381/mode/1up) Na liście z lutego 1947 roku zamiast „Guterberga” jest „Gutenberg”. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) To najpewniej przekręcony Gützkow.
-
-W Bielsku była też firma młynarska. Od 1 stycznia 1905 roku prowadzili ją razem Willy Wenzel i Wilhelm Müller. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJVEBTHF4I3H3C52DGV2FWSI2S5EMTZZ?issuepage=44) Firma „Wenzel i Müller” zniknęła z księgi w październiku 1930 roku. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZGIKSDCSIGPXA6N2SSUYPIS2TMDXVD5Z?issuepage=14)
-
-W 1942 roku telefon miała też Hilde Breitzke z młyna, „Bölzig-Mühle”. [130](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n381/mode/1up) Na liście z marca 1947 roku jest jeszcze stacja benzynowa Hansa Ebersbacha w Bielsku. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up)
+Na liście z marca 1947 roku jest jeszcze stacja benzynowa Hansa Ebersbacha w Bielsku. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up)
 
 ### Telewizor dla gospodyń
 
@@ -312,7 +318,7 @@ W 1962 roku kółka rolnicze z Bielska, Trzyńca, Łękini i Załęża umów
 
 Na początku 1967 roku gazeta napisała, że koło gospodyń w Koczale dostało od kółka 10 tysięcy złotych. Przewodnicząca Zofia Szepel powiedziała gazecie, na co pójdą. Miały wystarczyć na część ceny telewizora dla koła gospodyń w Bielsku i na plac zabaw dla dzieci. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66576) Czy telewizor kupiono, nie wiemy.
 
-### Siedemset metrów
+### Siedemset metrów do karetki
 
 W grudniu 1971 roku mieszkanka osady przy tartaku napisała do gazety. Mieszkało tam trzydzieści rodzin. Był sklep i stacja, ale w czasie deszczów i roztopów nie dało się tam dojechać. Mieszkańcy prosili kierownika tartaku, żeby naprawił drogę. Wysypano trochę trocin, ale to nic nie dało. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71465)
 
@@ -320,7 +326,7 @@ W grudniu 1971 roku mieszkanka osady przy tartaku napisała do gazety. Mieszka
 
 ### „Lasy wołają o pomoc”
 
-Piętnaście lat później przyjechał reporter. Tartak był drugi w województwie. Pracowało w nim ponad dziewięćdziesiąt osób, ale tego dnia brakowało co najmniej ośmiu i część maszyn stała. Do zepsutych pił nie było części. Drzewa były coraz cieńsze. „Obecnie wozimy do portu zapałki”, powiedział mistrz Edward Lubiński. „Lasy giną i wołają o pomoc”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3476)
+W grudniu 1986 roku gazeta wydrukowała reportaż z tartaku. Zakład był drugi w województwie. Pracowało w nim ponad dziewięćdziesiąt osób, ale tego dnia brakowało co najmniej ośmiu i część maszyn stała. Do zepsutych pił nie było części. Drzewa były coraz cieńsze. „Obecnie wozimy do portu zapałki”, powiedział mistrz Edward Lubiński. „Lasy giną i wołają o pomoc”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3476)
 
 Ludzie też odchodzili. Do tartaku nie było dojazdu ani autobusem, ani pociągiem. Z pobliskich wsi ostatnie połączenie z Miastkiem było o piętnastej, dokładnie wtedy, gdy kończyła się zmiana. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3476)
 
@@ -336,17 +342,17 @@ W lipcu 2001 roku gazeta zapowiadała, że między Koczałą a Bielskiem pows
 
 W maju 2006 roku gazeta napisała: „Jak bańka mydlana pękły marzenia koczalan o budowie biogazowni”. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81584) Pierwszą w Polsce taką wytwórnię otwarto w 2005 roku gdzie indziej, w [Pawłówku](https://adamzorib.github.io/pawlowko/#biogaz). W Koczale duńska firma otworzyła swoją w 2009 roku. Pisze o niej [kronika Koczały](https://adamzorib.github.io/koczala/#dunczyk).
 
-### Najpierw jagody
+### Czytelnia komputerowa
 
 Pod koniec lata 2005 roku otwarto w Bielsku czytelnię komputerową „Wiedza”, punkt biblioteki z Koczały. Miała trzy komputery, książki, gazety i gry planszowe. Internetu jeszcze nie było. Codziennie przychodziło około trzydziestu osób. Pracownica mówiła, że wcześniej nie było miejsca spotkań i dzieci bawiły się na ulicy. Tartak zapłacił za gry i materiały biurowe, a rada sołecka za drukarkę. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81959)
 
 Dwa lata później Internet już był. Godzina przy komputerze kosztowała złotówkę. W deszczowe wakacje 2007 roku dzieci szły skoro świt do lasu na jagody. Potem je sprzedawały i przesiadywały w czytelni. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82253)
 
-### Dwadzieścia lat
+### Najmłodszy sołtys w powiecie
 
 W 2007 roku sołtysem został Kamil Reszke. Miał dwadzieścia lat i był najmłodszym sołtysem w powiecie. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82042) Uczył się jeszcze informatyki i pracował w zakładach mięsnych. „Ludzie mnie we wsi znają. Byłem ministrantem, chodziłem po kolędzie”, mówił. „Głosowali na mnie głównie ludzie starsi. Tacy, co to mogliby być moimi dziadkami”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049)
 
-Kłopoty miał dorosłe. Kanalizację planowano od kilkunastu lat. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) Ciężarówki miały obwodnicę, ale i tak jeździły przez środek wsi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82042) Budowa kanalizacji i wodociągu ruszyła w kwietniu 2010 roku. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
+Kanalizację planowano od kilkunastu lat. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) Ciężarówki miały obwodnicę, ale i tak jeździły przez środek wsi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82042) Budowa kanalizacji i wodociągu ruszyła w kwietniu 2010 roku. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
 
 ### Żonaci i kawalerowie
 
@@ -358,13 +364,13 @@ W sierpniu 2007 roku uczniowie z Bielska pojechali do redakcji w Człuchowie
 
 Wieś dostała na to 2450 złotych w konkursie „Pożyteczne wakacje”. Zgłoszono 750 pomysłów, wygrało 181. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82057) „Nikt w to nie wierzył, nawet ja”, mówiła prowadząca czytelnię, która napisała wniosek. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82257) Czy gazetka się ukazała, nie wiemy.
 
-### Najpierw remiza, potem świetlica
+### Pierwszy kościół we wsi
 
 Do początku XXI wieku Bielsko nie miało własnego kościoła. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) Mszę odprawiano w remizie, później w świetlicy. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) Budowę kościoła zaczęto jesienią 2003 roku. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) Pomagał tartak. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) We wrześniu 2007 roku kościół pobłogosławił biskup. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82263) Patronem został święty Florian, opiekun strażaków. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82608)
 
 Opis parafii z 2010 roku podaje inne lata budowy, 1995–1998. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82608) Może chodzić o wcześniejszą kaplicę w remizie. Trzymamy się tego, co mówiono w czasie budowy.
 
-### Czarny koń
+### Strażacy z tartaku
 
 Jesienią 2007 roku w Koczale strażacy z całego powiatu ścigali się w zawodach. Wygrali ochotnicy z Bielska, ze straży przy tartaku. „To prawdziwy czarny koń tych zawodów”, powiedział zastępca komendanta. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82264) W maju 2010 roku dostali sztandar na sześćdziesięciolecie swojej straży. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82626)
 
@@ -386,8 +392,6 @@ W 2009 roku wieś urządziła festyn. Ciasta było chyba dziesięć blach. Zos
 
 „Wjeżdżających i wyjeżdżających z Bielska witają stare krzyże wystające z zarośli”, pisała gazeta w 2010 roku. To dwa dawne cmentarze, katolicki i ewangelicki. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631) Sołtys chciał posadzić tam drzewa i kwiaty, a na ewangelickim postawić tablicę. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) Czy to się udało, nie wiemy.
 
-W 2021 roku w Bielsku mieszkało 436 osób. [1](https://www.polskawliczbach.pl/wies_Bielsko_koczala_pomorskie)
-
 ## Kalendarium
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
@@ -402,11 +406,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1823** — Szkoła w Bielsku zamawia kronikę wydaną w Królewcu. [76](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
-**15 VI 1848** — Termin licytacji gospodarstwa Döra. [112](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n239/mode/1up)
-
 **X 1849** — Sześć gmin prosi sejm o ściółkę z królewskiego lasu. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7BERFJ4UCX5LLEOBSVHUO3XL2L6WHAES?issuepage=28)
-
-**X 1851** — Trwa sprawa o wypas na łąkach Koczały. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KSRCOMNW5JJ2S7IA5XFT26ITIINXPEF5?issuepage=4)
 
 **1858** — Sędzia zaczyna przyjeżdżać do wsi w wyznaczone dni. [12](https://www.digitale-sammlungen.de/de/view/bsb10509828?page=488)
 
@@ -414,11 +414,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **18 VIII 1870** — Friedrich Leopold Hinz ranny pod Saint-Privat. [67](https://www.digitale-sammlungen.de/de/view/bsb11532859?page=578)
 
-**1873** — Spór o wybór Johanna Dietza. [16](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286)
-
 **30 VII 1873** — Burza z gradem niszczy pola. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y5K6KXI4LSROHQQ47F2P4ZHXVMG5O4CN?issuepage=3)
 
-**5 II 1875** — Zapowiedziana licytacja około 3000 pni u Oppla. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4XHO2QYPZ67VCUTXJ2AZB6HZU47B2ACB?issuepage=14)
+**1873** — Spór o wybór Johanna Dietza. [16](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286)
 
 **3 II 1879** — Zapowiedziana licytacja sosen w gospodzie Oppla. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HN5FKYJ4YJC5CFSVC4IZGA3PWNGQU2O?issuepage=12)
 
@@ -438,15 +436,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1893** — Szosa omija Bölzig. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_188_246258)
 
-**30 XI 1895** — Termin ofert na nowy most przez Brdę. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_270_257594/page/n5)
-
 **1898** — Bölzig jest w rządowym planie nowej kolei. [82](https://www.digitale-sammlungen.de/de/view/bsb11853464?page=135)
-
-**1899** — W Berlinie badają żołądki dwóch wron z Bölzig. [29](https://www.digitale-sammlungen.de/de/view/bsb12058985?page=326)
 
 **V 1900** — Gazety piszą o dwóch parach bliźniąt. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_110_163375)
 
-**27 VIII 1901** — Ogłoszenie o przetargu na budynki przystanku. [33](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1523)
+**V 1900** — Siedziba parafii ewangelickiej, do której należy wieś, przechodzi z Dźwierzna do Koczały. [32](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=192)
 
 **1 X 1902** — Zapowiedziane otwarcie stacji, na razie dla towarów. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357313/page/n1)
 
@@ -454,19 +448,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1903** — Antysemita Böckler dostaje 50 głosów, liberał Wagner 16. Tak podała gazeta antysemitów. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TVU5JHRNH2DENFNA7GMZS4ES6AC2EBQL?issuepage=2)
 
-**1 XII 1910** — Spis: 760 mieszkańców. [35](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
-
 **VII 1911** — Gazeta podaje, że w pożarze zginęła czternastolatka. [36](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1911-07-13_1)
 
 **22 IV 1912** — Gazeta urzędowa: odznaczenie dla robotnika leśnego Johanna Hinza. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E774EFRSH7BCXIWXLDWWDOYDNNOJK5PH?issuepage=1)
 
-**VIII 1913** — Wąglik u krowy Hermanna Beckera. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_199_168445/page/n6)
-
 **1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [81](https://doi.org/10.5281/zenodo.18330751)
 
 **XII 1916** — Wyrok za ukryte zboże i parę kur dla sędziego. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K5FJQONFLJHAE5KN5DOW7C53E2FOKII6?issuepage=6)
-
-**VII 1921** — Spis cen: funt wołowiny za 12 marek. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OTDSTJZVP5SCYR7GROMO7HXHJLWU4O3A?issuepage=1)
 
 **23 IX 1924** — Pożar niszczy 31 zagród. [38](https://www.digitale-sammlungen.de/de/view/bsb00001162?page=982)
 
@@ -484,8 +472,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 1947** — 68 rodzin polskich i 33 ukraińskie. [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**1967** — Koło gospodyń z Koczały chce dołożyć do telewizora dla Bielska. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66576)
-
 **XII 1971** — List o drodze i karetce. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71465)
 
 **XII 1986** — Reportaż z tartaku. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3476)
@@ -500,10 +486,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 2007** — Gazeta pisze o dwudziestoletnim sołtysie. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82042)
 
-**VII 2007** — Gazeta opisuje festyn. Żonaci wygrywają z kawalerami 5:1. [88](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82254)
-
-**VIII 2007** — Uczniowie odwiedzają redakcję gazety w Człuchowie. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82257)
-
 **IX 2007** — Biskup błogosławi kościół. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82263)
 
 **Jesień 2007** — Strażacy z Bielska wygrywają zawody powiatowe. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82264)
@@ -513,6 +495,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **6 I 2009** — Właściciel tartaku składa wniosek o upadłość. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324)
 
 **2009** — Festyn i kawałek ciasta za 550 złotych. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
+
+**IV 2010** — Rusza budowa kanalizacji i wodociągu. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
 
 ## Liczby, nazwy, osoby
 
@@ -526,7 +510,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1867 | 528 | Podano przy spisie z 1871 roku. [15](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
 | 1871 | 554 | 336 ewangelików, 204 katolików, 14 Żydów. [15](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
 | 1885 | 589 | 70 domów. [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
-| 1890 | 576 | 18 Żydów. [27](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
+| 1890 | 576 | 302 ewangelików, 256 katolików, 18 Żydów. [27](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
 | 1895 | 589 | 351 ewangelików, 231 katolików, 7 Żydów. [26](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 653 | 387 ewangelików, 264 katolików, 2 Żydów. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
 | 1910 | 760 | 80 domów. [35](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
@@ -559,7 +543,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Paul Hinz** — cieśla z Volkssturmu, zaginiony
 
-**Guterberg i Bruno Knopp** — dawni właściciele tartaków
+**Ludwig i Erich Gützkow, Bruno Knop** — właściciele tartaków przed wojną
 
 **Edward Lubiński** — mistrz w tartaku, 1986 rok
 
