@@ -10,7 +10,7 @@ Wiele wsi w okolicy ma dokumenty z czasów krzyżackich. Bielsko nie. Nie znal
 
 ### Młynarz bez młyna
 
-Młyn w pobliskim Hamrze spłonął, najpewniej w czasie wojny ze Szwedami. W 1662 roku młynarz Jakub Fenc poprosił o pomoc starościnę człuchowską. Młyn był zrujnowany „przez teraźniejsze nieszczęśliwe czasy”, a resztę zabrał ogień. Starościna Joanna Katarzyna Leszczyńska dała mu wtedy „sztukę pustyni nad jeziorem Belskim”, między Hamrem a Koczałą. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Młyn w pobliskim Hamrze spłonął, najpewniej w czasie wojny ze Szwedami. W 1662 roku młynarz Jakub Henc poprosił o pomoc starościnę człuchowską. W dokumencie raz zapisano go jako Fenc. Młyn był zrujnowany „przez teraźniejsze nieszczęśliwe czasy”, a resztę zabrał ogień. Starościna Joanna Katarzyna Leszczyńska dała mu wtedy „sztukę pustyni nad jeziorem Belskim”, między Hamrem a Koczałą. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 Pustynią nazywano ziemię, której nikt nie uprawiał. To najstarszy znany ślad tej nazwy. O wsi dokument jeszcze nie mówi, tylko o jeziorze.
 
@@ -338,7 +338,7 @@ Ludzie też odchodzili. Do tartaku nie było dojazdu ani autobusem, ani pociągi
 
 ### Kto uratuje kolej?
 
-Dawniej w Bielsku ładowano drewnem pięć albo sześć wagonów dziennie. W 1995 roku kolej postanowiła rozebrać tory od Słosinka do Przechlewa. Dyrektor tartaku Tadeusz Lisowski proponował, że sam da nowe podkłady. Kolej się nie zgodziła. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) W 2002 roku dzielnicowy mówił, że tartak to jedyny większy zakład w całym jego rejonie, czyli w pięciu sołectwach. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
+Dawniej w Bielsku ładowano drewnem pięć albo sześć wagonów dziennie. W 1995 roku kolej postanowiła rozebrać tory od Słosinka do Przechlewa. Dyrektor tartaku Tadeusz Lisowski proponował, że sam da nowe podkłady. Kolej się nie zgodziła. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) Rozbiórkę zaczęto jednak dopiero w 2006 roku. Pisze o tym [kronika Przechlewa](https://adamzorib.github.io/przechlewo/#pociag). W 2002 roku dzielnicowy mówił, że tartak to jedyny większy zakład w całym jego rejonie, czyli w pięciu sołectwach. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
 ### Prąd z gnojowicy
 
@@ -400,7 +400,7 @@ W 2009 roku wieś urządziła festyn. Ciasta było chyba dziesięć blach. Zos
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
-**26 VI 1662** — Młynarz Jakub Fenc dostaje ziemię nad jeziorem Belskim. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+**26 VI 1662** — Młynarz Jakub Henc dostaje ziemię nad jeziorem Belskim. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 **1748** — Spis: „Folwark Bielski” i ośmiu mieszkańców. [7](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
@@ -525,7 +525,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Imiona i nazwiska
 
-**Jakub Fenc** — młynarz z Hamra, 1662 rok
+**Jakub Henc** — młynarz z Hamra, 1662 rok
 
 **Joanna Katarzyna Leszczyńska** — starościna człuchowska
 
