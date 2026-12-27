@@ -156,6 +156,10 @@ W grudniu 1889 roku gazeta podała wiadomość z Bölzig. W leśniczówce Ka
 
 Rok później robotnik z Bölzig zwoził swoje drewno na opał. Podszedł za blisko do ciężkiego wozu i upadł. Przejechały po nim oba tylne koła. Umarł tego samego dnia. Gazeta nazwała go tylko „H.”. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_002_245413)
 
+### Na buraki do Saksonii
+
+Wiosną część ludzi wyjeżdżała na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Po polsku mówiono, że jadą „na saksy”. Według książki z 1890 roku z Bielska jeździło 39 osób na 589 mieszkańców, czyli co piętnasta. [132](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
+
 ### Konie przed karczmą
 
 W styczniu 1892 roku gazeta z Torunia opisała stratę gospodarza z Bölzig. Cały dzień woził długie pnie, bo dobrze za to płacono. Potem stanął przed miejscową karczmą. W ciepłej izbie pił wódkę i grał w karty, a jego dwa konie wiele godzin stały na najtęższym mrozie. [66](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72230861/page/n2)
@@ -1047,6 +1051,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 131. [Der Reichsbote, 19 XI 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18) · DE  
    S. 18, wiadomość z Koczały z 15 listopada: władze uznały samodzielną parafię ewangelicką. — Odczyt ze skanu · XII 2026
+
+132. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: Bölzig, 589 mieszkańców, 39 wyjeżdżających, 6,6 procent. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
